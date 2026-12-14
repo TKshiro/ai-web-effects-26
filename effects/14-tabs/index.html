@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14 タブ切替 — Tabs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fx-page">
+<main class="demo" id="demo">
+<p class="back"><a href="../../index.html">26選に戻る</a></p>
+<p class="fx-no">14</p>
+<h1>タブ切替 <span lang="en">Tabs</span></h1>
+<p class="desc">同じ場所の中身だけを、豆の種類で切り替えます。ページを増やさずに仕様を見せるときに使います。</p>
+<div class="stage" data-demo="tabs"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="tabs"><div class="mini__bar"><strong>豆デスク</strong><span>詳細</span></div>
+<div aria-label="豆の詳細" role="tablist"><button aria-controls="panel-aroma" aria-selected="true" id="tab-aroma" role="tab" type="button">香り</button><button aria-controls="panel-roast" aria-selected="false" id="tab-roast" role="tab" type="button">煎り</button><button aria-controls="panel-delivery" aria-selected="false" id="tab-delivery" role="tab" type="button">届け方</button></div>
+<div aria-labelledby="tab-aroma" class="tab-panel" id="panel-aroma" role="tabpanel"><div aria-label="香りのイラスト" class="swatch swatch--a" role="img"></div><div><span class="badge">香り</span><strong>花と柑橘</strong><p class="yen">¥2,480<small>/月</small></p></div></div>
+<div aria-labelledby="tab-roast" class="tab-panel" hidden="" id="panel-roast" role="tabpanel"><div aria-label="煎りのイラスト" class="swatch swatch--b" role="img"></div><div><span class="badge">煎り</span><strong>浅煎り</strong><p>午前の会議向きです。</p></div></div>
+<div aria-labelledby="tab-delivery" class="tab-panel" hidden="" id="panel-delivery" role="tabpanel"><div aria-label="届け方のイラスト" class="swatch swatch--c" role="img"></div><div><span class="badge">届け方</span><strong>月曜の午前</strong><p>オフィスへお届けします。</p></div></div></div></div>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>「香り」「煎り」「届け方」の3タブで、パネルを1つだけ表示してください。選んだタブは aria-selected を true にし、他のパネルは hidden にしてください。</pre><button data-copy-prompt="tabs" type="button">この伝え方をコピー</button></div>
+<p class="credit">Made by PROTECH（AI導入支援・Web制作／西東京市） <a href="https://ai.pro-tech.jp">https://ai.pro-tech.jp</a></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

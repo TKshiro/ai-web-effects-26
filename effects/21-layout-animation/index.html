@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21 レイアウトアニメーション — Layout animation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fx-page">
+<main class="demo" id="demo">
+<p class="back"><a href="../../index.html">26選に戻る</a></p>
+<p class="fx-no">21</p>
+<h1>レイアウトアニメーション <span lang="en">Layout animation</span></h1>
+<p class="desc">袋の並びが入れ替わっても、各カードが元の位置から滑ります。カートの中の順番を変えるときに使います。</p>
+<div class="stage" data-demo="layout"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body" style="grid-template-columns:1fr"><div><span class="badge">並び</span><div class="bags"><div class="bag"><div class="swatch swatch--a"></div>A</div><div class="bag"><div class="swatch swatch--b"></div>B</div><div class="bag"><div class="swatch swatch--c"></div>C</div></div><button type="button">先頭を後ろへ</button></div></div></div></div>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>3つの袋のうち先頭を末尾へ移し、移動した袋だけが元の座標から新しい位置へ translate で滑るようにしてください。</pre><button data-copy-prompt="layout" type="button">この伝え方をコピー</button></div>
+<p class="credit">Made by PROTECH（AI導入支援・Web制作／西東京市） <a href="https://ai.pro-tech.jp">https://ai.pro-tech.jp</a></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

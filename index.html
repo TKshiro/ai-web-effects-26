@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIに一言で頼めるWebページエフェクト26選</title>
+<meta name="description" content="エフェクトの名前が分かれば、AIに一言で頼めます。架空の定期便「豆デスク」で動く26個の見本と、AIへの伝え方です。">
+<link rel="stylesheet" href="css/gallery.css">
+</head>
+<body class="fx-page">
+<a class="skip" href="#main">本文へスキップ</a>
+<main id="main">
+<header class="top">
+<div class="wrap">
+<p class="mono">AI × Frontend · 豆デスク</p>
+<h1>AIに一言で頼めるWebページエフェクト26選</h1>
+<p class="fx-lead">名前が分かれば、AIに一言で頼めます。下の見本は、架空のオフィス向けコーヒー定期便「豆デスク」です。実在の店でも、PROTECHの商品でもありません。各効果に日本語名、English name、「AIへの伝え方」とコピーボタンがあります。このファイルをブラウザで開くだけで動き、ビルドは要りません。</p>
+<p class="live-banner"><a href="https://ai.pro-tech.jp/tools/web-effects">ライブデモを見る <span>https://ai.pro-tech.jp/tools/web-effects</span></a></p>
+<p class="credit">Made by PROTECH（AI導入支援・Web制作／西東京市） <a href="https://ai.pro-tech.jp">https://ai.pro-tech.jp</a></p>
+<p class="hero-note">見本 — カードが傾き、クリックで広がります</p>
+</div>
+<div class="wrap">
+<div aria-label="3つの商品カードが傾き、クリックで広がる見本" class="stage stage--hero" data-demo="hero">
+<span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span>
+<div class="shelf">
+<article class="pcard" tabindex="0"><div aria-label="エチオピアのイラスト" class="swatch swatch--a" role="img"></div><span class="badge">浅煎り</span><strong>エチオピア</strong><p class="yen">¥2,480<small>/月</small></p><p class="more" hidden="">花のような香り。クリックしたカードが、同じ面のまま詳しい説明へ広がります。</p></article>
+<article class="pcard" tabindex="0"><div aria-label="ブラジルのイラスト" class="swatch swatch--b" role="img"></div><span class="badge">定番</span><strong>ブラジル</strong><p class="yen">¥2,180<small>/月</small></p><p class="more" hidden="">ナッツの香り。会議室のポット向きです。</p></article>
+<article class="pcard" tabindex="0"><div aria-label="グアテマラのイラスト" class="swatch swatch--c" role="img"></div><span class="badge">限定</span><strong>グアテマラ</strong><p class="yen">¥2,680<small>/月</small></p><p class="more" hidden="">カカオの余韻。午後の打ち合わせ向きです。</p></article>
+</div></div>
+</div>
+</header>
+<div class="wrap fx-layout">
+<nav class="fx-toc" aria-label="動きの分類"><a href="#s-hover">マウスを乗せる</a><a href="#s-pointer">ポインター</a><a href="#s-cards">カード</a><a href="#s-compare">比較・選択</a><a href="#s-detail">詳細</a><a href="#s-cart">カート</a><a href="#s-pay">フッター・決済</a></nav>
+<div>
+<section class="fx-sec" id="s-hover"><h2>マウスを乗せる <span lang="en">On hover</span></h2><article class="fx-row" id="effect-01">
+<div><p class="fx-no">01</p><h3>ホバー下線<span lang="en">Hover underline</span></h3><p>リンクにカーソルを載せたとき、下線が左から伸び、離すと右へ消えます。メニューや本文のリンクで、押せる場所を静かに伝えたいときに向きます。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>本文中のリンクは、ホバーで下線が左から伸び、マウスを外すと右へ消えるようにしてください。色は今の文字色、太さは2px。アニメは background-size だけにしてください。</pre><button data-copy-prompt="underline" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/01-hover-underline/">effects/01-hover-underline/</a></p></div>
+<div class="stage" data-demo="underline"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>マウスを乗せてみて</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="エチオピアのイラスト" class="swatch swatch--a" role="img"></div>
+<div><span class="badge">浅煎り</span><strong>エチオピア</strong><p class="yen">¥2,480<small>/月</small></p><a class="u" href="#s-hover">定期便を見る</a></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-02">
+<div><p class="fx-no">02</p><h3>ドロップダウン<span lang="en">Dropdown</span></h3><p>見出しの横に、関連ページを畳んで置けます。会社サイトのサービス一覧や、ECのカテゴリーで使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>「豆の種類」ボタンで、下に3件のメニューを開閉してください。開くときは少し下からフェードし、キーボードでも開閉できるように aria-expanded を切り替えてください。</pre><button data-copy-prompt="dropdown" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/02-dropdown/">effects/02-dropdown/</a></p></div>
+<div class="stage" data-demo="dropdown"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="豆の種類のイラスト" class="swatch swatch--b" role="img"></div>
+<div class="menu"><span class="badge">焙煎</span><button aria-expanded="false" type="button">豆の種類</button>
+<ul><li><a href="#s-hover">ライト ¥2,180</a></li><li><a href="#s-hover">マイルド ¥2,480</a></li><li><a href="#s-hover">ディープ ¥2,680</a></li></ul>
+<p class="yen">¥2,480<small>/月</small></p></div></div></div></div>
+</article><article class="fx-row" id="effect-03">
+<div><p class="fx-no">03</p><h3>マグネットボタン<span lang="en">Magnetic button</span></h3><p>主要なボタンが、カーソルに少し寄って戻ります。申し込みや問い合わせなど、押してほしい1個に使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>黒塗りの主要ボタンを、デスクトップではカーソルに最大8pxほど寄らせ、離すとばねで戻してください。スマホでは動かさず、動きを減らす設定では停止してください。</pre><button data-copy-prompt="magnet" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/03-magnetic-button/">effects/03-magnetic-button/</a></p></div>
+<div class="stage" data-demo="magnet"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>マウスを乗せてみて</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="オフィス便のイラスト" class="swatch swatch--c" role="img"></div>
+<div><span class="badge">人気</span><strong>オフィス便</strong><p class="yen">¥2,480<small>/月</small></p><button type="button">定期便を申し込む</button></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-04">
+<div><p class="fx-no">04</p><h3>マウス追従回転<span lang="en">Mouse-follow rotation</span></h3><p>平面のカードが、カーソルの位置に合わせて少し傾きます。商品の一点を立体に見せたいヒーロー向きです。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>正方形のカードを、枠の中のマウス位置に合わせて rotateX と rotateY で最大20度ほど傾けてください。枠の外に出たら水平に戻し、スマホでは傾けないでください。</pre><button data-copy-prompt="spin" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/04-mouse-follow-rotation/">effects/04-mouse-follow-rotation/</a></p></div>
+<div class="stage" data-demo="spin"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>マウスを乗せてみて</span><div class="spin-card"><div aria-label="豆デスクの袋のイラスト" class="swatch swatch--a" role="img"></div><span class="badge">立体</span><strong>豆デスク</strong><p class="yen">¥2,480<small>/月</small></p></div></div>
+</article></section><section class="fx-sec" id="s-pointer"><h2>ポインター <span lang="en">Pointer</span></h2><article class="fx-row" id="effect-05">
+<div><p class="fx-no">05</p><h3>カスタムカーソル<span lang="en">Custom cursor</span></h3><p>この枠の中だけ、通常の矢印を丸い点に変えます。サイト全体には付けません。ブランドの世界観を出す展示向きです。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>このデモ枠の中だけ、カーソルを青い丸に変えてください。枠の外や、サイトの他の部分は通常のカーソルのままにしてください。タップした位置にも点を動かしてください。</pre><button data-copy-prompt="cursor" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/05-custom-cursor/">effects/05-custom-cursor/</a></p></div>
+<div class="stage" data-demo="cursor"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>なぞってみて</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="カーソル見本のイラスト" class="swatch swatch--a" role="img"></div>
+<div><span class="badge">枠の中だけ</span><strong>カーソル見本</strong><p class="yen">¥2,180<small>/月</small></p></div>
+</div></div><span aria-hidden="true" class="cursor-dot" style="left:62%;top:58%"></span></div>
+</article><article class="fx-row" id="effect-06">
+<div><p class="fx-no">06</p><h3>ポインター反応背景<span lang="en">Dot grid</span></h3><p>点の格子が、近くを通るポインターに合わせて大きくなります。待ち時間の少ない背景の動きに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>8列の青い点の格子を置き、ポインターに近い点だけ scale で大きくしてください。色や位置は変えず、transform だけを使ってください。</pre><button data-copy-prompt="dots" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/06-dot-grid/">effects/06-dot-grid/</a></p></div>
+<div class="stage" data-demo="dots"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>マウスを乗せてみて</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="背景の点のイラスト" class="swatch swatch--b" role="img"></div>
+<div><span class="badge">ポインター</span><strong>背景の点</strong><p class="yen">¥2,480<small>/月</small></p></div>
+</div></div><div class="dotgrid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</article><article class="fx-row" id="effect-07">
+<div><p class="fx-no">07</p><h3>カーソルトレイル<span lang="en">Cursor trail</span></h3><p>通ったあとに小さな点が残って消えます。こちらもこの枠の中だけです。遊びのあるキャンペーン面向きで、業務画面には向きません。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>この枠の中だけ、ポインターの軌跡に小さな点が残り、0.4秒で縮んで消えるようにしてください。枠の外には点を出さないでください。</pre><button data-copy-prompt="trail" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/07-cursor-trail/">effects/07-cursor-trail/</a></p></div>
+<div class="stage" data-demo="trail"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>なぞってみて</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="軌跡のイラスト" class="swatch swatch--c" role="img"></div>
+<div><span class="badge">枠の中だけ</span><strong>軌跡</strong><p class="yen">¥2,680<small>/月</small></p></div>
+</div></div></div>
+</article></section><section class="fx-sec" id="s-cards"><h2>カード <span lang="en">Cards</span></h2><article class="fx-row" id="effect-08">
+<div><p class="fx-no">08</p><h3>チルトカード<span lang="en">Tilt card</span></h3><p>商品カードが、載せる位置に合わせて手前に傾きます。ECの1商品や、事例カードに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>白い商品カードに、ホバー中だけ perspective 付きの傾きと 4px の浮きを付けてください。離れたら元に戻し、reduced-motion では傾けないでください。</pre><button data-copy-prompt="tilt" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/08-tilt-card/">effects/08-tilt-card/</a></p></div>
+<div class="stage" data-demo="tilt"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>マウスを乗せてみて</span><article class="tilt-card"><div aria-label="オフィス定期便のイラスト" class="swatch swatch--a" role="img"></div><span class="badge">今週</span><strong>オフィス定期便</strong><p class="yen">¥2,480<small>/月</small></p><p>週のはじめに4袋</p></article></div>
+</article><article class="fx-row" id="effect-09">
+<div><p class="fx-no">09</p><h3>ホバーリビール<span lang="en">Hover reveal</span></h3><p>カードの色が、カーソルの入った側から広がります。一覧で「今見ているカード」を示すときに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>カードにホバーしたとき、入った側（左か右）から薄い青が scaleX で広がるようにしてください。中の文字は動かさないでください。</pre><button data-copy-prompt="reveal" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/09-hover-reveal/">effects/09-hover-reveal/</a></p></div>
+<div class="stage" data-demo="reveal"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>マウスを乗せてみて</span><article class="reveal-card" tabindex="0"><div aria-label="今週の豆のイラスト" class="swatch swatch--c" role="img"></div><span class="badge">新着</span><strong>今週の豆</strong><span>エチオピア</span><p class="yen">¥2,680<small>/月</small></p></article></div>
+</article><article class="fx-row" id="effect-10">
+<div><p class="fx-no">10</p><h3>ツールチップ<span lang="en">Tooltip</span></h3><p>用語の上で、短い説明を出します。はじめての人向けの補足で、本文を長くしたくないときに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>「ライトロースト」に点線を付け、ホバーとフォーカスとタップで「酸味がやわらかい煎り方」と表示してください。説明は枠の中に収め、レイアウトは動かさないでください。</pre><button data-copy-prompt="tip" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/10-tooltip/">effects/10-tooltip/</a></p></div>
+<div class="stage" data-demo="tip"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>マウスを乗せてみて</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="用語のイラスト" class="swatch swatch--b" role="img"></div>
+<div><span class="badge">豆の説明</span><strong>用語</strong><p class="yen">¥2,180<small>/月</small></p><p><span class="term" tabindex="0">ライトロースト</span></p><p class="tipbox" hidden="">酸味がやわらかい煎り方です。</p></div>
+</div></div></div>
+</article></section><section class="fx-sec" id="s-compare"><h2>比較・選択 <span lang="en">Compare and choose</span></h2><article class="fx-row" id="effect-11">
+<div><p class="fx-no">11</p><h3>カーソルスポットライト<span lang="en">Cursor spotlight</span></h3><p>2つのプランの上を、丸い光が追います。比べて選ばせたい料金表やコース表向きです。金額はこの見本には入れていません。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>2枚のプランカードの上に、ポインターを追う丸いスポットライトを重ねてください。光の外は少し暗くし、カードの中身は読めるままにしてください。</pre><button data-copy-prompt="spot" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/11-cursor-spotlight/">effects/11-cursor-spotlight/</a></p></div>
+<div class="stage" data-demo="spot"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>マウスを乗せてみて</span><div class="plans"><article class="plan"><div aria-label="週1プランのイラスト" class="swatch swatch--a" role="img"></div><span class="badge">小規模</span><strong>週1</strong><p>会議室向け</p><p class="yen">¥1,280<small>/月</small></p></article><article class="plan"><div aria-label="週2プランのイラスト" class="swatch swatch--b" role="img"></div><span class="badge">おすすめ</span><strong>週2</strong><p>フロア向け</p><p class="yen">¥2,480<small>/月</small></p></article></div></div>
+</article><article class="fx-row" id="effect-12">
+<div><p class="fx-no">12</p><h3>共有要素トランジション<span lang="en">Shared element</span></h3><p>小さいカードが、同じ見た目のまま詳しい面に広がります。一覧から詳細へ移るときに、別のページへ飛んだ感じを弱めます。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>「エチオピア」のカードをクリックすると、同じカードが横に広がり、説明の1行が出るようにしてください。対応ブラウザでは View Transitions を使い、無ければ width の変化に戻してください。</pre><button data-copy-prompt="shared" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/12-shared-element/">effects/12-shared-element/</a></p></div>
+<div class="stage" data-demo="shared"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><article class="bean" tabindex="0"><div aria-label="エチオピアのイラスト" class="swatch swatch--a" role="img"></div><span class="badge">単品</span><strong>エチオピア</strong><p class="yen">¥2,480<small>/月</small></p><p class="more" hidden="">花のような香り。オフィスの午前中向きです。</p></article></div>
+</article></section><section class="fx-sec" id="s-detail"><h2>詳細 <span lang="en">Detail</span></h2><article class="fx-row" id="effect-13">
+<div><p class="fx-no">13</p><h3>カルーセル<span lang="en">Carousel</span></h3><p>横に並んだ豆を、クリックしたまま引きずって切り替えます。写真が3枚ほどの商品詳細に向きます。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>3枚のスライドを横に並べ、ポインターでドラッグして隣へスナップしてください。縦スクロールは邪魔しないでください。</pre><button data-copy-prompt="carousel" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/13-carousel/">effects/13-carousel/</a></p></div>
+<div class="stage" data-demo="carousel"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>ドラッグしてみて</span><div aria-roledescription="carousel" class="carousel"><div class="viewport"><div class="track">
+<article class="slide"><div aria-label="ライトのイラスト" class="swatch swatch--a" role="img"></div><strong>ライト</strong><p class="yen">¥2,180<small>/月</small></p></article>
+<article class="slide"><div aria-label="マイルドのイラスト" class="swatch swatch--b" role="img"></div><strong>マイルド</strong><p class="yen">¥2,480<small>/月</small></p></article>
+<article class="slide"><div aria-label="ディープのイラスト" class="swatch swatch--c" role="img"></div><strong>ディープ</strong><p class="yen">¥2,680<small>/月</small></p></article>
+</div></div><div aria-label="煎り方" class="dots" role="tablist"><button aria-current="true" aria-label="ライト" type="button"></button><button aria-label="マイルド" type="button"></button><button aria-label="ディープ" type="button"></button></div></div></div>
+</article><article class="fx-row" id="effect-14">
+<div><p class="fx-no">14</p><h3>タブ切替<span lang="en">Tabs</span></h3><p>同じ場所の中身だけを、豆の種類で切り替えます。ページを増やさずに仕様を見せるときに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>「香り」「煎り」「届け方」の3タブで、パネルを1つだけ表示してください。選んだタブは aria-selected を true にし、他のパネルは hidden にしてください。</pre><button data-copy-prompt="tabs" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/14-tabs/">effects/14-tabs/</a></p></div>
+<div class="stage" data-demo="tabs"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="tabs"><div class="mini__bar"><strong>豆デスク</strong><span>詳細</span></div>
+<div aria-label="豆の詳細" role="tablist"><button aria-controls="panel-aroma" aria-selected="true" id="tab-aroma" role="tab" type="button">香り</button><button aria-controls="panel-roast" aria-selected="false" id="tab-roast" role="tab" type="button">煎り</button><button aria-controls="panel-delivery" aria-selected="false" id="tab-delivery" role="tab" type="button">届け方</button></div>
+<div aria-labelledby="tab-aroma" class="tab-panel" id="panel-aroma" role="tabpanel"><div aria-label="香りのイラスト" class="swatch swatch--a" role="img"></div><div><span class="badge">香り</span><strong>花と柑橘</strong><p class="yen">¥2,480<small>/月</small></p></div></div>
+<div aria-labelledby="tab-roast" class="tab-panel" hidden="" id="panel-roast" role="tabpanel"><div aria-label="煎りのイラスト" class="swatch swatch--b" role="img"></div><div><span class="badge">煎り</span><strong>浅煎り</strong><p>午前の会議向きです。</p></div></div>
+<div aria-labelledby="tab-delivery" class="tab-panel" hidden="" id="panel-delivery" role="tabpanel"><div aria-label="届け方のイラスト" class="swatch swatch--c" role="img"></div><div><span class="badge">届け方</span><strong>月曜の午前</strong><p>オフィスへお届けします。</p></div></div></div></div>
+</article><article class="fx-row" id="effect-15">
+<div><p class="fx-no">15</p><h3>アイコンモーフィング<span lang="en">Icon morph</span></h3><p>再生が一時停止に替わり、ハートが一度だけ膨らみます。動画の操作や、お気に入りの反応に使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>再生アイコンをクリックすると一時停止の2本線に替わるようにしてください。ハートはクリックのたびに一度だけ拡大して戻してください。色の変化で意味が伝わらなくならないようにしてください。</pre><button data-copy-prompt="morph" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/15-icon-morph/">effects/15-icon-morph/</a></p></div>
+<div class="stage" data-demo="morph"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="紹介動画のイラスト" class="swatch swatch--c" role="img"></div>
+<div><span class="badge">30秒</span><strong>紹介動画</strong><p class="yen">¥2,480<small>/月</small></p><div class="morph"><button aria-label="再生" class="ico play" type="button"><i></i><b></b></button><button aria-label="お気に入り" class="heart" type="button"></button></div></div>
+</div></div></div>
+</article></section><section class="fx-sec" id="s-cart"><h2>カート <span lang="en">Cart</span></h2><article class="fx-row" id="effect-16">
+<div><p class="fx-no">16</p><h3>リップル<span lang="en">Ripple</span></h3><p>押した位置から丸い波が広がります。ボタンを押したことが指先に残る、短い反応です。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>黒いボタンを押した位置から、白い半透明の円が広がって消えるようにしてください。円はボタンの中に収め、transform と opacity だけで動かしてください。</pre><button data-copy-prompt="ripple" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/16-ripple/">effects/16-ripple/</a></p></div>
+<div class="stage" data-demo="ripple"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="エチオピアのイラスト" class="swatch swatch--a" role="img"></div>
+<div><span class="badge">カート</span><strong>エチオピア</strong><p class="yen">¥2,480<small>/月</small></p><button type="button">カートに入れる</button></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-17">
+<div><p class="fx-no">17</p><h3>成功フィードバック<span lang="en">Success feedback</span></h3><p>押した直後は「送信しています」、少しして「受け付けました」に変わります。注文や問い合わせの完了を、画面の色だけに頼らず文字で伝えます。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>ボタンを押したら文言を「送信しています」にし、0.7秒後に「受け付けました」へ変えてください。くるくるの絵だけにせず、文字でも状態が分かるようにしてください。</pre><button data-copy-prompt="success" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/17-success-feedback/">effects/17-success-feedback/</a></p></div>
+<div class="stage" data-demo="success"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="今月の便のイラスト" class="swatch swatch--b" role="img"></div>
+<div><span class="badge">確認</span><strong>今月の便</strong><p class="yen">¥2,480<small>/月</small></p><button type="button">注文を確定</button></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-18">
+<div><p class="fx-no">18</p><h3>数字ロール<span lang="en">Number roll</span></h3><p>件数が0から目標まで転がります。在庫や利用件数を出した瞬間に、目を止めたいときに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>ボタンを押したら、0から1280まで0.7秒で増える数字を表示してください。等幅の数字にして、幅がガタつかないようにしてください。動きを減らす設定では最初から1280を出してください。</pre><button data-copy-prompt="count" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/18-number-roll/">effects/18-number-roll/</a></p></div>
+<div class="stage" data-demo="count"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="利用中の席のイラスト" class="swatch swatch--c" role="img"></div>
+<div><span class="badge">オフィス</span><strong>利用中の席</strong><p class="yen">¥2,480<small>/月</small></p><p class="num">0</p><button type="button">件数を出す</button></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-19">
+<div><p class="fx-no">19</p><h3>トースト<span lang="en">Toast</span></h3><p>「カートに入れました」が隅に出て、下の線が縮むと消えます。操作の結果を、ページを移動せずに伝えます。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>画面右下に「カートに入れました」と出し、下の線が2.4秒で左から消えたらトーストも閉じてください。連続で押しても重ならないようにしてください。</pre><button data-copy-prompt="toast" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/19-toast/">effects/19-toast/</a></p></div>
+<div class="stage" data-demo="toast"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="ライトのイラスト" class="swatch swatch--a" role="img"></div>
+<div><span class="badge">追加</span><strong>ライト</strong><p class="yen">¥2,180<small>/月</small></p><button type="button">追加したことを知らせる</button></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-20">
+<div><p class="fx-no">20</p><h3>ドロワー<span lang="en">Drawer</span></h3><p>右からカートの中身が滑って入ります。ページ全体を遷移させずに中身を確認するときに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>「カート」で右からパネルが入り、「閉じる」で戻るようにしてください。動きは translateX だけにしてください。</pre><button data-copy-prompt="drawer" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/20-drawer/">effects/20-drawer/</a></p></div>
+<div class="stage" data-demo="drawer"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="カートの中身のイラスト" class="swatch swatch--b" role="img"></div>
+<div><span class="badge">1点</span><strong>カートの中身</strong><p class="yen">¥2,480<small>/月</small></p><button data-open="" type="button">カート</button></div>
+</div></div><aside class="drawer"><span class="badge">カート</span><strong>ライト</strong><p class="yen">¥2,180</p><button type="button">閉じる</button></aside></div>
+</article><article class="fx-row" id="effect-21">
+<div><p class="fx-no">21</p><h3>レイアウトアニメーション<span lang="en">Layout animation</span></h3><p>袋の並びが入れ替わっても、各カードが元の位置から滑ります。カートの中の順番を変えるときに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>3つの袋のうち先頭を末尾へ移し、移動した袋だけが元の座標から新しい位置へ translate で滑るようにしてください。</pre><button data-copy-prompt="layout" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/21-layout-animation/">effects/21-layout-animation/</a></p></div>
+<div class="stage" data-demo="layout"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body" style="grid-template-columns:1fr"><div><span class="badge">並び</span><div class="bags"><div class="bag"><div class="swatch swatch--a"></div>A</div><div class="bag"><div class="swatch swatch--b"></div>B</div><div class="bag"><div class="swatch swatch--c"></div>C</div></div><button type="button">先頭を後ろへ</button></div></div></div></div>
+</article></section><section class="fx-sec" id="s-pay"><h2>フッター・決済 <span lang="en">Footer and checkout</span></h2><article class="fx-row" id="effect-22">
+<div><p class="fx-no">22</p><h3>アコーディオン<span lang="en">Accordion</span></h3><p>質問を畳み、開いたものだけ中身を出します。フッター前のFAQや、配送条件の補足に使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>「配送日」を開くと説明が出て、もう一度押すと閉じるようにしてください。summary はボタンとしてキーボードで操作できるようにしてください。</pre><button data-copy-prompt="accordion" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/22-accordion/">effects/22-accordion/</a></p></div>
+<div class="stage" data-demo="accordion"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="配送のイラスト" class="swatch swatch--a" role="img"></div>
+<div><span class="badge">よくある質問</span><strong>配送</strong><p class="yen">¥2,480<small>/月</small></p><div class="acc"><details><summary>配送日</summary><p>見本では月曜の午前です。</p></details></div></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-23">
+<div><p class="fx-no">23</p><h3>スケルトン<span lang="en">Skeleton</span></h3><p>中身が届くまでのあいだ、灰色の棒が光って待ちを示します。商品詳細や一覧の読み込みに使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>ボタンを押したら灰色の棒を3本出し、光が左から右へ流れて、0.9秒後に「エチオピア ライト」の文言に替えてください。棒の高さは最初から確保してください。</pre><button data-copy-prompt="skeleton" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/23-skeleton/">effects/23-skeleton/</a></p></div>
+<div class="stage" data-demo="skeleton"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="読み込み前のイラスト" class="swatch swatch--b" role="img"></div>
+<div><span class="badge">在庫</span><strong>読み込み前</strong><p class="yen">¥2,480<small>/月</small></p><button type="button">読み込む</button><div aria-hidden="true" class="skel-demo"></div></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-24">
+<div><p class="fx-no">24</p><h3>モーダル<span lang="en">Modal</span></h3><p>うしろをぼかして、確認の窓だけを前に出します。注文の前の最終確認に使います。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>「確認する」で枠いっぱいの半透明とぼかしを出し、白い窓に「この内容で進めます」と「閉じる」を置いてください。閉じるまではうしろを操作できない見た目にしてください。</pre><button data-copy-prompt="modal" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/24-modal/">effects/24-modal/</a></p></div>
+<div class="stage" data-demo="modal"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="注文前の確認のイラスト" class="swatch swatch--c" role="img"></div>
+<div><span class="badge">最終</span><strong>注文前の確認</strong><p class="yen">¥2,680<small>/月</small></p><button data-open-modal="" type="button">確認する</button></div>
+</div></div><div class="modal" hidden=""><div aria-label="確認" role="dialog"><span class="badge">確認</span><p>この内容で進めます。</p><p class="yen">¥2,680<small>/月</small></p><button data-close="" type="button">閉じる</button></div></div></div>
+</article><article class="fx-row" id="effect-25">
+<div><p class="fx-no">25</p><h3>エラーフィードバック<span lang="en">Error feedback</span></h3><p>形式が違う入力が左右に二度振れ、赤い文言が出ます。決済やメールの入力ミスを、色だけに頼らず伝えます。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>メール欄が空、または @ が無い状態で送信したら、欄を左右に二度振り、赤い「メールの形式を確認してください。」を出してください。正しい形なら赤を消してください。</pre><button data-copy-prompt="error" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/25-error-feedback/">effects/25-error-feedback/</a></p></div>
+<div class="stage" data-demo="error"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="お届け先のイラスト" class="swatch swatch--a" role="img"></div>
+<div><span class="badge">メール</span><strong>お届け先</strong><p class="yen">¥2,480<small>/月</small></p><form><input aria-label="メール" class="err-input" placeholder="mail@example.com" type="email"/><p class="err" hidden="">メールの形式を確認してください。</p><button type="submit">送信</button></form></div>
+</div></div></div>
+</article><article class="fx-row" id="effect-26">
+<div><p class="fx-no">26</p><h3>ページトランジション<span lang="en">Page transition</span></h3><p>暗い幕が上から降り、次の画面に替わってから開きます。この見本では枠の中の2画面だけを切り替えます。</p>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>枠の中だけで、黒い幕が上から降り、文言が「豆のメニュー」と「注文の確認」で入れ替わってから幕が開くようにしてください。サイト全体の遷移にはしないでください。</pre><button data-copy-prompt="curtain" type="button">この伝え方をコピー</button></div><p class="fx-folder"><a href="effects/26-page-transition/">effects/26-page-transition/</a></p></div>
+<div class="stage" data-demo="curtain"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="screens"><div class="mini__bar"><strong>豆デスク</strong><span>画面切替</span></div><p>豆のメニュー</p><p class="yen">¥2,480<small>/月</small></p><div class="curtain">移動</div></div><button data-next="" type="button">次の画面</button></div>
+</article></section>
+<div class="fx-actions">
+<button data-copy-all type="button">全プロンプトをまとめてコピー</button>
+<a class="btn btn--primary" href="prompts/web-effects-prompts.md" download>用語集をダウンロード（.md）</a>
+<a class="btn" href="prompts/web-effects-prompts.en.md">English prompts</a>
+</div>
+</div>
+</div>
+</main>
+<footer class="colophon"><div class="wrap">
+<p>Made by PROTECH（AI導入支援・Web制作／西東京市） <a href="https://ai.pro-tech.jp">https://ai.pro-tech.jp</a></p>
+<p>MIT License. Copyright (c) 2026 TKshiro.</p>
+<p>動きを減らす設定（prefers-reduced-motion）では、傾き、軌跡、数字の回転、幕の移動を止めています。</p>
+</div></footer>
+<script src="js/gallery.js"></script>
+</body>
+</html>

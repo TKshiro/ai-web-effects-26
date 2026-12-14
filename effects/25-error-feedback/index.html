@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>25 エラーフィードバック — Error feedback</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fx-page">
+<main class="demo" id="demo">
+<p class="back"><a href="../../index.html">26選に戻る</a></p>
+<p class="fx-no">25</p>
+<h1>エラーフィードバック <span lang="en">Error feedback</span></h1>
+<p class="desc">形式が違う入力が左右に二度振れ、赤い文言が出ます。決済やメールの入力ミスを、色だけに頼らず伝えます。</p>
+<div class="stage" data-demo="error"><span class="hint"><span aria-hidden="true" class="hint__hand"></span>クリック</span><div class="mini"><div class="mini__bar"><strong>豆デスク</strong><span>定期便</span><span>法人向け</span><span>カート</span></div><div class="mini__body">
+<div aria-label="お届け先のイラスト" class="swatch swatch--a" role="img"></div>
+<div><span class="badge">メール</span><strong>お届け先</strong><p class="yen">¥2,480<small>/月</small></p><form><input aria-label="メール" class="err-input" placeholder="mail@example.com" type="email"/><p class="err" hidden="">メールの形式を確認してください。</p><button type="submit">送信</button></form></div>
+</div></div></div>
+<div class="prompt"><p class="prompt__label">AIへの伝え方</p><pre>メール欄が空、または @ が無い状態で送信したら、欄を左右に二度振り、赤い「メールの形式を確認してください。」を出してください。正しい形なら赤を消してください。</pre><button data-copy-prompt="error" type="button">この伝え方をコピー</button></div>
+<p class="credit">Made by PROTECH（AI導入支援・Web制作／西東京市） <a href="https://ai.pro-tech.jp">https://ai.pro-tech.jp</a></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
