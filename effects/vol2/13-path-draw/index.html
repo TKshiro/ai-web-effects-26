@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手書き文字の描画 — Path draw</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p><a href="../../../index.html">一覧へ戻る</a></p>
+<h1>手書き文字の描画 <span lang="en">Path draw</span></h1>
+<p>枠に入ると線が順番に描かれます。</p>
+<div class="stage"><svg viewBox="0 0 120 40" width="180" height="60" aria-label="手書きの線"><path id="p" d="M10 30 Q 40 5 70 25 T 110 15" fill="none" stroke="#0757c2" stroke-width="3"/></svg></div>
+<h2>AIへの伝え方</h2>
+<pre id="prompt">SVGの線を、枠に入ったときだけ描いてください。動きを減らす設定では最初から描き終わった線にしてください。</pre>
+<button type="button" id="copy">この伝え方をコピー</button>
+<p>ライブ: <a href="https://ai.pro-tech.jp/tools/web-effects-20">https://ai.pro-tech.jp/tools/web-effects-20</a></p>
+<p>Made by PROTECH <a href="https://ai.pro-tech.jp/contact">相談する</a></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

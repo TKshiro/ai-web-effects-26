@@ -1,24 +1,23 @@
-# AIに一言で頼めるWebページエフェクト26選
+# AIで作るWebエフェクト集 / AI-made Web UI Effects
 
-**ライブデモ: [https://ai.pro-tech.jp/tools/web-effects](https://ai.pro-tech.jp/tools/web-effects)**
+**ライブ: [https://ai.pro-tech.jp/tools/web-effects](https://ai.pro-tech.jp/tools/web-effects)**
 
-![豆デスクの商品カードと26個のエフェクト見本](docs/preview.png)
+![豆デスクの見本](docs/preview.png)
 
-Made by PROTECH（AI導入支援・Web制作／西東京市） [https://ai.pro-tech.jp](https://ai.pro-tech.jp)
+PROTECH（AI導入支援・Web制作／西東京市）の公開見本です。架空のコーヒー定期便「豆デスク」で動きを確認できます。実在の店でも、PROTECHの商品でもありません。依存パッケージはなく、ビルドも要りません。
 
-エフェクトの名前が分かれば、AIにその名前と「AIへの伝え方」を渡して、ページの動きを正確に頼めます。このリポジトリは、架空のオフィス向けコーヒー定期便「豆デスク」で動く見本26個です。実在の店でも、PROTECHの商品でもありません。依存パッケージはなく、ビルドも要りません。`index.html` をブラウザで開くだけで動きます。
+This is a dependency-free collection of web UI motions from PROTECH. The samples use a fictional coffee subscription, 豆デスク. Open `index.html` in a browser. There is no build step.
 
-## 使い方
+## 使い方 / How to use
 
-1. `index.html` をブラウザで開く。7つの分類に、26個の見本が並びます。
-2. 付けたい動きの日本語名と English name を探す。
-3. 「この伝え方をコピー」を押し、今のページの場所と色を書き足してAIに渡す。全文は [prompts/web-effects-prompts.md](prompts/web-effects-prompts.md)、英語版は [prompts/web-effects-prompts.en.md](prompts/web-effects-prompts.en.md) です。
-4. 最小例は `effects/` 以下です。各フォルダの `index.html`、`style.css`、`script.js` だけで、その効果が単体で動きます。
-5. OSの「視差効果を減らす」（`prefers-reduced-motion: reduce`）では、傾き、軌跡、数字の回転、幕の移動を止めています。状態は色だけでなく文言でも出します。
+1. `index.html` を開くと、最初の26個が分類ごとに動きます。Vol.2 と作り方の単体は [catalog.html](catalog.html) からフォルダへ進めます。
+2. 各フォルダは `index.html`、`style.css`、`script.js` だけで動きます。
+3. 「AIへの伝え方」をコピーし、自分のサイトの場所と色を書き足して渡します。全文は [prompts/](prompts/) です。
+4. `prefers-reduced-motion: reduce` では遷移を止めます。
 
-公開中の見本（サイト本体のヘッダーや相談ポップアップを含む版）は [https://ai.pro-tech.jp/tools/web-effects](https://ai.pro-tech.jp/tools/web-effects) です。
+相談: [https://ai.pro-tech.jp/contact](https://ai.pro-tech.jp/contact)
 
-## 26個の効果
+## 最初の26個
 
 | No | 日本語名 | English | フォルダ | プロンプト要約 |
 | --- | --- | --- | --- | --- |
@@ -49,71 +48,55 @@ Made by PROTECH（AI導入支援・Web制作／西東京市） [https://ai.pro-t
 | 25 | エラーフィードバック | Error feedback | [25-error-feedback](effects/25-error-feedback/) | 形式が違うと左右に二度振り、赤い文言を出す |
 | 26 | ページトランジション | Page transition | [26-page-transition](effects/26-page-transition/) | 枠の中だけで黒い幕が降りて画面が替わる |
 
-## GitHub Pages
+## Vol.2（20個）
 
-このリポジトリの作成側から GitHub Pages を有効にはできません。公開する場合は、リポジトリの Settings → Pages で Branch を `main`、フォルダを `/ (root)` にしてください。有効にすると `index.html` がサイトのトップになります。
+| 名前 | フォルダ | ライブ |
+| --- | --- | --- |
+| 流体ハイライト | [effects/vol2/01-fluid-tabs](effects/vol2/01-fluid-tabs/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| カード追光 | [effects/vol2/02-edge-glow](effects/vol2/02-edge-glow/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| 時差フェードイン | [effects/vol2/03-stagger](effects/vol2/03-stagger/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| その場展開 | [effects/vol2/04-expand](effects/vol2/04-expand/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| マグネットボタン | [effects/vol2/05-magnet](effects/vol2/05-magnet/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| 一覧オーバービュー | [effects/vol2/06-overview](effects/vol2/06-overview/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| 3Dカルーセル | [effects/vol2/07-carousel-3d](effects/vol2/07-carousel-3d/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| ガラスドック | [effects/vol2/08-glass-dock](effects/vol2/08-glass-dock/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| ガラスメニュー | [effects/vol2/09-glass-menu](effects/vol2/09-glass-menu/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| ドラッグ並べ替え | [effects/vol2/10-drag-sort](effects/vol2/10-drag-sort/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| 料金カード選択 | [effects/vol2/11-pricing](effects/vol2/11-pricing/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| ドラッグ比較 | [effects/vol2/12-before-after](effects/vol2/12-before-after/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| 手書き文字の描画 | [effects/vol2/13-path-draw](effects/vol2/13-path-draw/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| 長押しチャージ | [effects/vol2/14-hold](effects/vol2/14-hold/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| 円形テーマ切替 | [effects/vol2/15-theme-circle](effects/vol2/15-theme-circle/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| ステッカーめくり | [effects/vol2/16-peel](effects/vol2/16-peel/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| ピクセル分解 | [effects/vol2/17-pixel](effects/vol2/17-pixel/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| アップロード変形 | [effects/vol2/18-upload](effects/vol2/18-upload/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| 可変フォント幅 | [effects/vol2/19-variable-font](effects/vol2/19-variable-font/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
+| フリップ時計 | [effects/vol2/20-flip-clock](effects/vol2/20-flip-clock/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
 
-## ライセンス
+## 作り方のページと同じ見本（12個）
 
-[MIT License](LICENSE)。Copyright (c) 2026 TKshiro.
+| 名前 | フォルダ | ライブ |
+| --- | --- | --- |
+| アコーディオン | [effects/guides/accordion](effects/guides/accordion/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/accordion) |
+| カルーセル | [effects/guides/carousel](effects/guides/carousel/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/carousel) |
+| 数字カウントアップ | [effects/guides/count-up](effects/guides/count-up/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/count-up) |
+| ダークモード切り替え | [effects/guides/dark-mode-toggle](effects/guides/dark-mode-toggle/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/dark-mode-toggle) |
+| グラスモーフィズム | [effects/guides/glassmorphism](effects/guides/glassmorphism/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/glassmorphism) |
+| ハンバーガーメニュー | [effects/guides/hamburger-menu](effects/guides/hamburger-menu/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/hamburger-menu) |
+| ホバーエフェクト | [effects/guides/hover-effects](effects/guides/hover-effects/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/hover-effects) |
+| モーダルウィンドウ | [effects/guides/modal](effects/guides/modal/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/modal) |
+| マウスストーカー | [effects/guides/mouse-stalker](effects/guides/mouse-stalker/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/mouse-stalker) |
+| ページ遷移 | [effects/guides/page-transition](effects/guides/page-transition/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/page-transition) |
+| スクロールアニメーション | [effects/guides/scroll-animation](effects/guides/scroll-animation/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/scroll-animation) |
+| タブ切り替え | [effects/guides/tabs](effects/guides/tabs/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/tabs) |
 
----
+## プロンプト
 
-# 26 web page effects you can ask an AI for by name
+- [prompts/web-effects-prompts.md](prompts/web-effects-prompts.md)
+- [prompts/web-effects-prompts.en.md](prompts/web-effects-prompts.en.md)
+- [prompts/web-effects-20.md](prompts/web-effects-20.md)
+- [prompts/detail-pages.md](prompts/detail-pages.md)
 
-**Live demo: [https://ai.pro-tech.jp/tools/web-effects](https://ai.pro-tech.jp/tools/web-effects)**
-
-Made by PROTECH (AI adoption support and web production, Nishitokyo) [https://ai.pro-tech.jp](https://ai.pro-tech.jp)
-
-If you know the name of a motion, you can hand that name and a precise prompt to an AI. This repository is a dependency-free collection of 26 working samples, built around a fictional office coffee subscription, 豆デスク. It is not a real shop and not a PROTECH product. Open `index.html` in a browser. There is no build step.
-
-The preview image is at the top of this file.
-
-## How to use
-
-1. Open `index.html`. The 26 samples are grouped into seven sections.
-2. Find the motion by its Japanese name and its English name.
-3. Press the copy button on 「AIへの伝え方」 and add where it should go, plus your colors, before you pass it to an AI. The full set is [prompts/web-effects-prompts.md](prompts/web-effects-prompts.md). The English wording is [prompts/web-effects-prompts.en.md](prompts/web-effects-prompts.en.md).
-4. Each folder under `effects/` is a minimal example: `index.html`, `style.css`, and `script.js` run on their own.
-5. When `prefers-reduced-motion: reduce` is set, tilt, trails, the number roll, and the page curtain stop. State is never communicated by color alone.
-
-The same samples, inside the PROTECH site, are at [https://ai.pro-tech.jp/tools/web-effects](https://ai.pro-tech.jp/tools/web-effects).
-
-## The 26 effects
-
-| No | English | 日本語名 | Folder | Prompt summary |
-| --- | --- | --- | --- | --- |
-| 01 | Hover underline | ホバー下線 | [01-hover-underline](effects/01-hover-underline/) | Underline grows from the left and clears to the right |
-| 02 | Dropdown | ドロップダウン | [02-dropdown](effects/02-dropdown/) | Toggle a 3-item menu and aria-expanded |
-| 03 | Magnetic button | マグネットボタン | [03-magnetic-button](effects/03-magnetic-button/) | Primary button eases toward the pointer, about 8px |
-| 04 | Mouse-follow rotation | マウス追従回転 | [04-mouse-follow-rotation](effects/04-mouse-follow-rotation/) | Card tilts up to about 20° inside the frame |
-| 05 | Custom cursor | カスタムカーソル | [05-custom-cursor](effects/05-custom-cursor/) | Blue dot cursor inside the frame only |
-| 06 | Dot grid | ポインター反応背景 | [06-dot-grid](effects/06-dot-grid/) | Nearby dots scale up; transform only |
-| 07 | Cursor trail | カーソルトレイル | [07-cursor-trail](effects/07-cursor-trail/) | Trail dots shrink away in 0.4s inside the frame |
-| 08 | Tilt card | チルトカード | [08-tilt-card](effects/08-tilt-card/) | Hover tilt plus a 4px lift; still when reduced-motion |
-| 09 | Hover reveal | ホバーリビール | [09-hover-reveal](effects/09-hover-reveal/) | Pale blue wipes in from the side the pointer entered |
-| 10 | Tooltip | ツールチップ | [10-tooltip](effects/10-tooltip/) | Dotted term shows a short note on hover, focus, and tap |
-| 11 | Cursor spotlight | カーソルスポットライト | [11-cursor-spotlight](effects/11-cursor-spotlight/) | A round spotlight follows the pointer over two plans |
-| 12 | Shared element | 共有要素トランジション | [12-shared-element](effects/12-shared-element/) | The same card widens and reveals one line |
-| 13 | Carousel | カルーセル | [13-carousel](effects/13-carousel/) | Drag three slides and snap to the neighbor |
-| 14 | Tabs | タブ切替 | [14-tabs](effects/14-tabs/) | Three tabs, one panel, aria-selected |
-| 15 | Icon morph | アイコンモーフィング | [15-icon-morph](effects/15-icon-morph/) | Play becomes pause; the heart pops once |
-| 16 | Ripple | リップル | [16-ripple](effects/16-ripple/) | A white circle expands from the press point |
-| 17 | Success feedback | 成功フィードバック | [17-success-feedback](effects/17-success-feedback/) | Label changes from sending to received |
-| 18 | Number roll | 数字ロール | [18-number-roll](effects/18-number-roll/) | Count from 0 to 1280 in 0.7 seconds |
-| 19 | Toast | トースト | [19-toast](effects/19-toast/) | Corner toast closes as its bar runs out |
-| 20 | Drawer | ドロワー | [20-drawer](effects/20-drawer/) | Cart panel enters with translateX only |
-| 21 | Layout animation | レイアウトアニメーション | [21-layout-animation](effects/21-layout-animation/) | Only the moved bag slides to the end |
-| 22 | Accordion | アコーディオン | [22-accordion](effects/22-accordion/) | Open and close the delivery-date disclosure |
-| 23 | Skeleton | スケルトン | [23-skeleton](effects/23-skeleton/) | Skeleton bars shimmer, then the product name |
-| 24 | Modal | モーダル | [24-modal](effects/24-modal/) | Blurred scrim and a confirm window |
-| 25 | Error feedback | エラーフィードバック | [25-error-feedback](effects/25-error-feedback/) | Invalid email shakes twice with red text |
-| 26 | Page transition | ページトランジション | [26-page-transition](effects/26-page-transition/) | A black curtain swaps two screens inside the frame |
-
-## GitHub Pages
-
-GitHub Pages cannot be turned on from the environment that published this repository. To host it, open Settings → Pages, choose branch `main` and folder `/ (root)`. `index.html` then becomes the site root.
-
-## License
+## ライセンス / License
 
 [MIT License](LICENSE). Copyright (c) 2026 TKshiro.

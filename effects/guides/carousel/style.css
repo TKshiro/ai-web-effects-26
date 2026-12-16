@@ -1,0 +1,13 @@
+:root{--ink:#0A0A0A;--blue:#0757c2;--line:#e4e4e7}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:#f6f8fb;line-height:1.6}
+main{max-width:40rem;margin:0 auto;padding:1.25rem}
+a{color:var(--blue)}
+.stage{position:relative;min-height:180px;overflow:hidden;border-radius:16px;padding:14px;background:#dfeaf6;background-image:radial-gradient(rgba(0,70,160,.22) 1.1px,transparent 1.1px);background-size:16px 16px}
+.panel{background:#fff;border-radius:12px;padding:12px;min-height:120px}
+button,summary{min-height:44px;border:0;border-radius:999px;background:#0A0A0A;color:#fff;font:inherit;font-weight:700;padding:0 .9rem;cursor:pointer}
+pre{overflow-x:auto;background:#f4f8ff;padding:12px;border-radius:12px;white-space:pre-wrap}
+h1{font-size:1.6rem;line-height:1.3}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.track{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}.track article{flex:0 0 72%;scroll-snap-align:center;background:#fff;border-radius:12px;min-height:100px;padding:12px;font-weight:800}
