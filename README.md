@@ -10,7 +10,7 @@ This is a dependency-free collection of web UI motions from PROTECH. The samples
 
 ## 使い方 / How to use
 
-1. `index.html` を開くと、最初の26個が分類ごとに動きます。Vol.2 と作り方の単体は [catalog.html](catalog.html) からフォルダへ進めます。
+1. `index.html` を開くと、最初の26個が分類ごとに動きます。Vol.2、Vol.3 と作り方の単体は [catalog.html](catalog.html) からフォルダへ進めます。
 2. 各フォルダは `index.html`、`style.css`、`script.js` だけで動きます。
 3. 「AIへの伝え方」をコピーし、自分のサイトの場所と色を書き足して渡します。全文は [prompts/](prompts/) です。
 4. `prefers-reduced-motion: reduce` では遷移を止めます。
@@ -73,6 +73,36 @@ This is a dependency-free collection of web UI motions from PROTECH. The samples
 | 可変フォント幅 | [effects/vol2/19-variable-font](effects/vol2/19-variable-font/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
 | フリップ時計 | [effects/vol2/20-flip-clock](effects/vol2/20-flip-clock/) | [20選](https://ai.pro-tech.jp/tools/web-effects-20) |
 
+
+## Vol.3（24個）
+
+| 名前 | フォルダ | ライブ |
+| --- | --- | --- |
+| 追従ヘッダー | [01-sticky-header](effects/vol3/01-sticky-header/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/sticky-header) |
+| ページトップボタン | [02-back-to-top](effects/vol3/02-back-to-top/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/back-to-top) |
+| メガメニュー | [03-mega-menu](effects/vol3/03-mega-menu/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-03) |
+| メイソンリー | [04-masonry](effects/vol3/04-masonry/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/masonry) |
+| スクロールスナップ | [05-scroll-snap](effects/vol3/05-scroll-snap/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/scroll-snap) |
+| パララックス | [06-parallax](effects/vol3/06-parallax/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/parallax) |
+| タイピングアニメーション | [07-typing](effects/vol3/07-typing/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/typing-animation) |
+| 1文字ずつ出るテキスト | [08-text-reveal](effects/vol3/08-text-reveal/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/text-animation) |
+| グラデーションアニメーション | [09-gradient](effects/vol3/09-gradient/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/gradient-animation) |
+| 無限ループスライダー | [10-marquee](effects/vol3/10-marquee/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/infinite-slider) |
+| 画像ズーム・ライトボックス | [11-zoom](effects/vol3/11-zoom/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/image-zoom) |
+| ローディング画面 | [12-loading](effects/vol3/12-loading/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/loading-animation) |
+| フローティングラベル | [13-float](effects/vol3/13-float/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-13) |
+| パスワード表示切替 | [14-password](effects/vol3/14-password/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-14) |
+| リアルタイムバリデーション | [15-valid](effects/vol3/15-valid/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-15) |
+| トグルスイッチ | [16-toggle](effects/vol3/16-toggle/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects/toggle-switch) |
+| ファイルドロップ | [17-file](effects/vol3/17-file/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-17) |
+| いいねボタン | [18-like](effects/vol3/18-like/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-18) |
+| 紙吹雪 | [19-confetti](effects/vol3/19-confetti/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-19) |
+| コピーボタン | [20-copy](effects/vol3/20-copy/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-20) |
+| もっと見る | [21-more](effects/vol3/21-more/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-21) |
+| ボトムシート | [22-sheet](effects/vol3/22-sheet/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-22) |
+| スワイプで削除 | [23-swipe](effects/vol3/23-swipe/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-23) |
+| FAB展開 | [24-fab](effects/vol3/24-fab/) | [ライブ](https://ai.pro-tech.jp/tools/web-effects-3#effect-24) |
+
 ## 作り方のページと同じ見本（12個）
 
 | 名前 | フォルダ | ライブ |
@@ -90,12 +120,26 @@ This is a dependency-free collection of web UI motions from PROTECH. The samples
 | スクロールアニメーション | [effects/guides/scroll-animation](effects/guides/scroll-animation/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/scroll-animation) |
 | タブ切り替え | [effects/guides/tabs](effects/guides/tabs/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/tabs) |
 
+
+| 追従ヘッダー | [effects/guides/sticky-header](effects/guides/sticky-header/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/sticky-header) |
+| ページトップ | [effects/guides/back-to-top](effects/guides/back-to-top/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/back-to-top) |
+| メイソンリー | [effects/guides/masonry](effects/guides/masonry/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/masonry) |
+| スクロールスナップ | [effects/guides/scroll-snap](effects/guides/scroll-snap/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/scroll-snap) |
+| パララックス | [effects/guides/parallax](effects/guides/parallax/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/parallax) |
+| タイピング | [effects/guides/typing-animation](effects/guides/typing-animation/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/typing-animation) |
+| テキストアニメーション | [effects/guides/text-animation](effects/guides/text-animation/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/text-animation) |
+| グラデーション | [effects/guides/gradient-animation](effects/guides/gradient-animation/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/gradient-animation) |
+| 無限スライダー | [effects/guides/infinite-slider](effects/guides/infinite-slider/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/infinite-slider) |
+| 画像ズーム | [effects/guides/image-zoom](effects/guides/image-zoom/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/image-zoom) |
+| ローディング | [effects/guides/loading-animation](effects/guides/loading-animation/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/loading-animation) |
+| トグルスイッチ | [effects/guides/toggle-switch](effects/guides/toggle-switch/) | [作り方](https://ai.pro-tech.jp/tools/web-effects/toggle-switch) |
 ## プロンプト
 
 - [prompts/web-effects-prompts.md](prompts/web-effects-prompts.md)
 - [prompts/web-effects-prompts.en.md](prompts/web-effects-prompts.en.md)
 - [prompts/web-effects-20.md](prompts/web-effects-20.md)
 - [prompts/detail-pages.md](prompts/detail-pages.md)
+- [prompts/web-effects-3.md](prompts/web-effects-3.md)
 
 ## ライセンス / License
 
