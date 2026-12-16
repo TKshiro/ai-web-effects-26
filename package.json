@@ -1,0 +1,35 @@
+{
+  "name": "protech-fx",
+  "version": "0.1.0",
+  "description": "Copy PROTECH web-effect samples into a project, or serve them over MCP.",
+  "type": "module",
+  "bin": {
+    "protech-fx": "./bin/protech-fx.js"
+  },
+  "files": [
+    "bin",
+    "cli",
+    "registry.json",
+    "effects",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "registry": "node scripts/build-registry.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TKshiro/ai-web-effects-26.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "css",
+    "animation",
+    "ui",
+    "mcp"
+  ]
+}

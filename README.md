@@ -1,5 +1,50 @@
 # AIで作るWebエフェクト集 / AI-made Web UI Effects
 
+## コマンド一つで使う（CLI / MCP） / Use it with one command
+
+インストールは不要です。Node.js 18以上があれば、見本のファイルを今のディレクトリへコピーできます。
+
+No install. With Node.js 18 or newer, copy a sample into the current directory:
+
+```bash
+npx github:TKshiro/ai-web-effects-26 list
+npx github:TKshiro/ai-web-effects-26 add sticky-header
+npx github:TKshiro/ai-web-effects-26 add mouse-stalker --react --dir ./src/effects
+npx github:TKshiro/ai-web-effects-26 prompt loading-animation --variant custom
+npx github:TKshiro/ai-web-effects-26 open parallax
+```
+
+`list` は分類、slug、日本語名、英語名を出します。`--json` で機械向けです。`add` の標準は HTML（`index.html` / `style.css` / `script.js`）です。作り方のページがある24個は `--react` と `--vue` もあります。それ以外は list に「HTMLのみ」と出ます。同じファイルがあるときは `--force` が無いと上書きしません。
+
+`list` prints the group, slug, Japanese name, and English name. `--json` prints the registry. `add` copies HTML by default. The 24 guide effects also have `--react` and `--vue`. Everything else is marked HTML only. Existing files are left in place unless you pass `--force`.
+
+言語は `--lang ja`（標準）と `--lang en` です。
+
+### MCP
+
+AIのコーディングツールから見本とプロンプトを取るには、stdioのMCPサーバーを登録します。
+
+Register the stdio MCP server so a coding tool can fetch a sample or a prompt.
+
+Cursor（`.cursor/mcp.json`）と VS Code（`.vscode/mcp.json`）:
+
+```json
+{
+  "mcpServers": {
+    "protech-fx": {
+      "command": "npx",
+      "args": ["-y", "github:TKshiro/ai-web-effects-26", "mcp"]
+    }
+  }
+}
+```
+
+Claude Desktop（`claude_desktop_config.json`）も同じ `mcpServers` です。
+
+Claude Desktop uses the same `mcpServers` block in `claude_desktop_config.json`.
+
+ツールは `list_effects`、`get_effect`（slug と framework）、`get_prompt`（slug と variant）です。
+
 **ライブ: [https://ai.pro-tech.jp/tools/web-effects](https://ai.pro-tech.jp/tools/web-effects)**
 
 ![豆デスクの見本](docs/preview.png)

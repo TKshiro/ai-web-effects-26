@@ -1,0 +1,2095 @@
+[
+  {
+    "slug": "accordion",
+    "nameJa": "アコーディオン",
+    "nameEn": "Accordion",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/accordion/index.html",
+        "effects/guides/accordion/style.css",
+        "effects/guides/accordion/script.js"
+      ],
+      "react": [
+        "effects/guides/accordion/react/Effect.jsx",
+        "effects/guides/accordion/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/accordion/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "FAQをdetailsとsummaryのアコーディオンにしてください。答えは最初からHTMLに書き、閉じても消さないでください。",
+      "custom": "中身はgrid-template-rowsを0frから1frへ280msで遷移。内側はoverflow:hidden。同じnameで一つだけ開く。summaryの印は開いたとき225度回す。prefers-reduced-motionでは遷移なし。ボタンをsummaryの中に追加しないでください。",
+      "fix": "開閉アニメが効きません。max-heightではなくgrid-template-rowsを使い、内側のdivにoverflow:hiddenがあるか確認してください。summaryの中にbuttonが無いことも見てください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/accordion"
+  },
+  {
+    "slug": "back-to-top",
+    "nameJa": "ページトップボタン",
+    "nameEn": "Back to top",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/back-to-top/index.html",
+        "effects/guides/back-to-top/style.css",
+        "effects/guides/back-to-top/script.js"
+      ],
+      "react": [
+        "effects/guides/back-to-top/react/Effect.jsx",
+        "effects/guides/back-to-top/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/back-to-top/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "一定量スクロールしたら右下に先頭へ戻るボタンを出し、押したら上へ戻してください。",
+      "custom": "40pxを超えたら表示。見えないあいだはhidden。押したらscrollToでtop 0。prefers-reduced-motionではbehavior auto。aria-labelは先頭へ。フッターにも同じリンク。",
+      "fix": "見えていないのにタブで止まります。opacityではなくhiddenにして、表示中だけ焦点が当たるようにしてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/back-to-top"
+  },
+  {
+    "slug": "carousel",
+    "nameJa": "カルーセル",
+    "nameEn": "Carousel",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/carousel/index.html",
+        "effects/guides/carousel/style.css",
+        "effects/guides/carousel/script.js"
+      ],
+      "react": [
+        "effects/guides/carousel/react/Effect.jsx",
+        "effects/guides/carousel/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/carousel/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "3枚のカードを横スクロールで送り、離すと一枚にスナップするカルーセルをCSSで作ってください。自動再生はしないでください。",
+      "custom": "トラックはflex、gapは10px、各面は72%、scroll-snap-typeはx mandatory、alignはcenter。前と次のボタンと、枚数と同じドットを置き、今のドットはaria-current。reduced-motionではsmoothをautoにしてください。ループと自動再生は不要です。",
+      "fix": "ドットと見えている枚がずれます。scrollLeftを面の幅で割るとき、gapを含めているか確認してください。また複製した枚をドットの数に入れないでください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/carousel"
+  },
+  {
+    "slug": "count-up",
+    "nameJa": "数字カウントアップ",
+    "nameEn": "Count up",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/count-up/index.html",
+        "effects/guides/count-up/style.css",
+        "effects/guides/count-up/script.js"
+      ],
+      "react": [
+        "effects/guides/count-up/react/Effect.jsx",
+        "effects/guides/count-up/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/count-up/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "スクロールで見えたら、数字を0からHTMLに書いてある最終値まで増やしてください。スクリプトが無くても最終値が読めるようにしてください。",
+      "custom": "最終値は1280で、HTMLの初期テキストは1,280。時間は900ms、イージングは1-Math.pow(1-p,3)。表示はtoLocaleString(&#x27;ja-JP&#x27;)。tabular-nums。IntersectionObserverで一度だけ。prefers-reduced-motionでは最終値のまま。単位の「杯」は数字の外。aria-liveは付けないでください。",
+      "fix": "数字が0のままです。HTMLのテキストを0にしているので、最終値を書いてください。スクリプトは動き始める瞬間だけ0から増やし、reduced-motionではその最終値を触らないでください。またスクロールのたびに再開しているので、Observerは一度でdisconnectしてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/count-up"
+  },
+  {
+    "slug": "dark-mode-toggle",
+    "nameJa": "ダークモード切り替え",
+    "nameEn": "Dark mode toggle",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/dark-mode-toggle/index.html",
+        "effects/guides/dark-mode-toggle/style.css",
+        "effects/guides/dark-mode-toggle/script.js"
+      ],
+      "react": [
+        "effects/guides/dark-mode-toggle/react/Effect.jsx",
+        "effects/guides/dark-mode-toggle/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/dark-mode-toggle/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "明るい配色と暗い配色をボタンで切り替え、選んだ方を保存してください。最初の表示で色がちらつかないようにしてください。",
+      "custom": "色はCSS変数。html[data-theme=dark]で暗い値。headの早い位置でlocalStorageを読みdata-themeを付ける。ボタンはaria-pressed。保存が無いときはprefers-color-scheme。円はボタン位置からclip-pathを500msで広げるが、prefers-reduced-motionでは即時。写真は反転しないでください。",
+      "fix": "暗い画面が一瞬明るくなります。テーマの適用が本体のJSの後になっています。head内の、CSSの直後に短いスクリプトを置き、localStorageの値をhtmlのdata-themeへ先に書いてください。失敗してもcatchして描画は続けてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/dark-mode-toggle"
+  },
+  {
+    "slug": "glassmorphism",
+    "nameJa": "グラスモーフィズム",
+    "nameEn": "Glassmorphism",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/glassmorphism/index.html",
+        "effects/guides/glassmorphism/style.css",
+        "effects/guides/glassmorphism/script.js"
+      ],
+      "react": [
+        "effects/guides/glassmorphism/react/Effect.jsx",
+        "effects/guides/glassmorphism/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/glassmorphism/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "写真の上に、背後がぼける半透明のカードを置いてください。文字はぼかさず、ぼかしが使えない環境では白いカードにしてください。",
+      "custom": "backgroundはrgba(255,255,255,.45)、borderは1pxのrgba(255,255,255,.8)、backdrop-filterはblur(12px) saturate(140%)。カードの範囲だけ。@supportsが無ければ背景#fff。文字はカードの子。スクロールする大きな面には掛けないでください。",
+      "fix": "文字が読めません。filterを文字を含む要素に掛けているので、backdrop-filterに替え、文字は子要素のままにしてください。背後が白一色なら、点か写真を背面に置いてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/glassmorphism"
+  },
+  {
+    "slug": "gradient-animation",
+    "nameJa": "グラデーションアニメーション",
+    "nameEn": "Gradient flow",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/gradient-animation/index.html",
+        "effects/guides/gradient-animation/style.css",
+        "effects/guides/gradient-animation/script.js"
+      ],
+      "react": [
+        "effects/guides/gradient-animation/react/Effect.jsx",
+        "effects/guides/gradient-animation/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/gradient-animation/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "見出しの背景グラデーションを、4秒で横に流してください。本文にはかけないでください。",
+      "custom": "linear-gradientを90度、色は#c4a574 #6b3a1f #e7d3b0。background-sizeは300% 100%、animationは4s linear infinite。prefers-reduced-motionでは止める。文字にかけるならbackground-clip:textで、一語だけ。",
+      "fix": "文字が途中で読めません。グラデーションを文字ではなく背景の帯に移し、文字色は#0A0A0Aに戻してください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/gradient-animation"
+  },
+  {
+    "slug": "hamburger-menu",
+    "nameJa": "ハンバーガーメニュー",
+    "nameEn": "Hamburger menu",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/hamburger-menu/index.html",
+        "effects/guides/hamburger-menu/style.css",
+        "effects/guides/hamburger-menu/script.js"
+      ],
+      "react": [
+        "effects/guides/hamburger-menu/react/Effect.jsx",
+        "effects/guides/hamburger-menu/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/hamburger-menu/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "三本線のボタンを押すと×になり、右からパネルが開くメニューを作ってください。閉じたらボタンにフォーカスを戻してください。",
+      "custom": "線の遷移は200ms、パネルはtranslateX(100%)からnoneへ250ms。幅は220px。aria-expandedとaria-controlsを更新し、Escapeで閉じ、開いているあいだ背面は操作できないようにしてください。prefers-reduced-motionでは遷移時間を0にしてください。チェックボックス方式は使わないでください。",
+      "fix": "×にはなるのにパネルが出ません。ボタンのクラスとパネルのクラスを、同じsetOpenで切り替えてください。また閉じたあとにフォーカスが背面へ残るので、ボタンへfocusを戻してください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/hamburger-menu"
+  },
+  {
+    "slug": "hover-effects",
+    "nameJa": "ホバーエフェクト",
+    "nameEn": "Hover effects",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/hover-effects/index.html",
+        "effects/guides/hover-effects/style.css",
+        "effects/guides/hover-effects/script.js"
+      ],
+      "react": [
+        "effects/guides/hover-effects/react/Effect.jsx",
+        "effects/guides/hover-effects/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/hover-effects/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "本文リンクの下線が左から伸びるホバーをCSSで作ってください。フォーカスが見えるときも同じ下線にしてください。",
+      "custom": "下線は文字色、太さ2px、background-sizeを0から100%へ250ms。:hoverと:focus-visibleの両方。カードの縁の光は--xと--yの円で半径80px、枠から出たら消す。(hover:hover) and (pointer:fine)のときだけ動かし、それ以外は輪郭だけ。画像は最初から表示し、ホバーではscale(1.04)まで。prefers-reduced-motionでは遷移をやめてください。",
+      "fix": "スマホで説明が出ません。説明をtitle属性やホバー専用の要素に隠しているので、本文へ出してください。下線は残し、:focus-visibleでも同じ背景サイズになるように直してください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/hover-effects"
+  },
+  {
+    "slug": "image-zoom",
+    "nameJa": "画像ズーム・ライトボックス",
+    "nameEn": "Image zoom",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/image-zoom/index.html",
+        "effects/guides/image-zoom/style.css",
+        "effects/guides/image-zoom/script.js"
+      ],
+      "react": [
+        "effects/guides/image-zoom/react/Effect.jsx",
+        "effects/guides/image-zoom/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/image-zoom/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "画像は最初から見せ、ホバーで枠の中だけ少し拡大し、クリックでdialogを開いてください。",
+      "custom": "overflow:hidden、scaleは1.15まで。dialog.showModal、閉じたら元のボタンへfocus。altは窓にも。タッチではタップで開く。widthはアニメしない。",
+      "fix": "スマホで画像が出ません。ホバーまで隠しているので、最初から表示し、タップでdialogが開くようにしてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/image-zoom"
+  },
+  {
+    "slug": "infinite-slider",
+    "nameJa": "無限ループスライダー",
+    "nameEn": "Infinite slider",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/infinite-slider/index.html",
+        "effects/guides/infinite-slider/style.css",
+        "effects/guides/infinite-slider/script.js"
+      ],
+      "react": [
+        "effects/guides/infinite-slider/react/Effect.jsx",
+        "effects/guides/infinite-slider/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/infinite-slider/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "同じ名前を二組にして、半分だけ動く無限ループの帯を作ってください。",
+      "custom": "trackを-50%まで20秒で動かす。hoverとfocus-withinでanimation-play-state:paused。prefers-reduced-motionでは止める。実在ロゴは使わない。価格は置かない。",
+      "fix": "継ぎ目で空白が出ます。中身を二組にして、移動を-50%で止めてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/infinite-slider"
+  },
+  {
+    "slug": "loading-animation",
+    "nameJa": "ローディング画面",
+    "nameEn": "Loading",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/loading-animation/index.html",
+        "effects/guides/loading-animation/style.css",
+        "effects/guides/loading-animation/script.js"
+      ],
+      "react": [
+        "effects/guides/loading-animation/react/Effect.jsx",
+        "effects/guides/loading-animation/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/loading-animation/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "読み込み中は36pxの円を回し、終わったら隠して本文を出してください。本文は最初からHTMLに書いてください。",
+      "custom": "円は直径36px、線3px、上だけ#0757c2、0.8秒で1回転。role=status、名前は読み込み中。完了でhiddenを切り替え。prefers-reduced-motionでは回転を止め、文言だけ。全画面にはしないでください。",
+      "fix": "スピナーが消えません。完了の分岐でhiddenにしてください。また本文を空のdivに後から入れているので、最初からHTMLへ書いてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/loading-animation"
+  },
+  {
+    "slug": "masonry",
+    "nameJa": "メイソンリー",
+    "nameEn": "Masonry",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/masonry/index.html",
+        "effects/guides/masonry/style.css",
+        "effects/guides/masonry/script.js"
+      ],
+      "react": [
+        "effects/guides/masonry/react/Effect.jsx",
+        "effects/guides/masonry/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/masonry/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "高さの違うカードをCSSのcolumnsで縦に詰め、カードの途中では改段しないでください。",
+      "custom": "columnsは2、720px以上で3。break-inside:avoid。gapは12px。比較したい価格はgrid。狭い幅は一列。",
+      "fix": "カードの真ん中で次の列に割れます。articleにbreak-inside:avoidを付けてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/masonry"
+  },
+  {
+    "slug": "modal",
+    "nameJa": "モーダルウィンドウ",
+    "nameEn": "Modal dialog",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/modal/index.html",
+        "effects/guides/modal/style.css",
+        "effects/guides/modal/script.js"
+      ],
+      "react": [
+        "effects/guides/modal/react/Effect.jsx",
+        "effects/guides/modal/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/modal/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "確認をdialogのモーダルで出してください。Escapeと閉じるボタンで閉じ、閉じたあとは開いたボタンに戻してください。",
+      "custom": "showModalで開き、::backdropはrgba(10,16,28,.45)、角丸16px、幅は最大320pxかつ画面から24px内側。背景クリックはevent.targetがdialogのときだけclose。フォームはmethod=dialog。prefers-reduced-motionでは開く遷移をやめてください。中身は最初からHTMLに書いてください。",
+      "fix": "決定ボタンを押すと窓が閉じません。form method=dialogになっているか、クリック判定がカードの中までcloseしていないかを見てください。閉じたあとにfocusが戻っていないので、closeイベントで開いたボタンへ戻してください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/modal"
+  },
+  {
+    "slug": "mouse-stalker",
+    "nameJa": "マウスストーカー",
+    "nameEn": "Mouse stalker",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/mouse-stalker/index.html",
+        "effects/guides/mouse-stalker/style.css",
+        "effects/guides/mouse-stalker/script.js"
+      ],
+      "react": [
+        "effects/guides/mouse-stalker/react/Effect.jsx",
+        "effects/guides/mouse-stalker/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/mouse-stalker/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "ポインターに遅れて付いてくる円を、指定した枠の中だけに置いてください。矢印は消さず、円はクリックを邪魔しないでください。",
+      "custom": "円の直径は28px、色は#0070F3、毎フレーム残差の18%だけ近づけてください。リンクの上では46pxに拡大し、mix-blend-modeはmultiply。軌跡の点は10pxで420ms後に消します。pointer-eventsはnone。細かいポインターが無い画面では常時追従をやめ、タップ位置に一度だけ置きます。prefers-reduced-motionでは補間をせず目標へ直接置いてください。",
+      "fix": "円がリンクのクリックを奪います。pointer-events: noneを付け、拡大判定はelementFromPointで円の下の要素を見るように直してください。またmousemoveだけになっているので、pointerdownでも同じ目標を更新し、タッチで何も起きない状態をやめてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/mouse-stalker"
+  },
+  {
+    "slug": "page-transition",
+    "nameJa": "ページ遷移",
+    "nameEn": "Page transition",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/page-transition/index.html",
+        "effects/guides/page-transition/style.css",
+        "effects/guides/page-transition/script.js"
+      ],
+      "react": [
+        "effects/guides/page-transition/react/Effect.jsx",
+        "effects/guides/page-transition/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/page-transition/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "画面の入れ替えを、対応ブラウザではView Transitionsのフェードにしてください。未対応と、動きを減らす設定では、普通に中身を替えてください。",
+      "custom": "同一文書ではdocument.startViewTransitionでDOMを替える。時間は320ms。::view-transition-old(root)とnewをフェード。共有するカードだけ、遷移の直前にview-transition-nameを一つ付け、終わったら外す。複数ページでは@view-transition{navigation:auto}。prefers-reduced-motionではAPIを呼ばないでください。",
+      "fix": "未対応のブラウザで画面が変わりません。startViewTransitionのコールバックの中だけでDOMを替えているので、APIが無いときは同じ関数を直接呼んでください。また一覧のカード全部に同じview-transition-nameが残っています。直前の一つだけにしてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/page-transition"
+  },
+  {
+    "slug": "parallax",
+    "nameJa": "パララックス",
+    "nameEn": "Parallax",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/parallax/index.html",
+        "effects/guides/parallax/style.css",
+        "effects/guides/parallax/script.js"
+      ],
+      "react": [
+        "effects/guides/parallax/react/Effect.jsx",
+        "effects/guides/parallax/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/parallax/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "ヒーローの背景だけを、スクロールより遅く動かしてください。本文は動かさないでください。",
+      "custom": "奥はscrollTopの0.2倍、手前は0.5倍。本文は係数0。幅640px未満とprefers-reduced-motionではtransformをnone。横移動は禁止。範囲はヒーローの高さだけ。",
+      "fix": "本文がスクロールでずれます。translateを本文ではなく背景の層だけに付けてください。狭い幅では係数を0にしてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/parallax"
+  },
+  {
+    "slug": "scroll-animation",
+    "nameJa": "スクロールアニメーション",
+    "nameEn": "Scroll animation",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/scroll-animation/index.html",
+        "effects/guides/scroll-animation/style.css",
+        "effects/guides/scroll-animation/script.js"
+      ],
+      "react": [
+        "effects/guides/scroll-animation/react/Effect.jsx",
+        "effects/guides/scroll-animation/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/scroll-animation/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "スクロールで画面に入ったカードを、下から少し上がりながら表示してください。文章は最初からHTMLに置き、動きはopacityとtransformだけにしてください。",
+      "custom": "移動は12px、時間は450ms、項目の時差は80ms。IntersectionObserverのthresholdは0.4。一度出たらdisconnect。animation-timeline:view()が使えるときはそれに任せ、無ければクラス方式。prefers-reduced-motionでは待ちなしで表示。スクリプト無しでも文章は見えるようにしてください。",
+      "fix": "カードがスクロールしても出ません。Observerの対象がdisplay:noneになっていないか、thresholdが高すぎないかを見てください。またJSが失敗したときにopacity:0のまま残るので、htmlにjsクラスが無いときは透明度を1にするCSSを足してください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/scroll-animation"
+  },
+  {
+    "slug": "scroll-snap",
+    "nameJa": "スクロールスナップ",
+    "nameEn": "Scroll snap",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/scroll-snap/index.html",
+        "effects/guides/scroll-snap/style.css",
+        "effects/guides/scroll-snap/script.js"
+      ],
+      "react": [
+        "effects/guides/scroll-snap/react/Effect.jsx",
+        "effects/guides/scroll-snap/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/scroll-snap/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "縦のセクションが端で止まるscroll-snapを作り、横スクロールは枠の中だけにしてください。",
+      "custom": "親はscroll-snap-type:y mandatory。子はscroll-snap-align:start。固定バーがあるのでscroll-padding-top:64px。横はdivのoverflow-xだけ。autoplayは無し。",
+      "fix": "固定ヘッダーの下に見出しが隠れます。scroll-padding-topをヘッダーの高さにしてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/scroll-snap"
+  },
+  {
+    "slug": "sticky-header",
+    "nameJa": "追従ヘッダー",
+    "nameEn": "Sticky header",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/sticky-header/index.html",
+        "effects/guides/sticky-header/style.css",
+        "effects/guides/sticky-header/script.js"
+      ],
+      "react": [
+        "effects/guides/sticky-header/react/Effect.jsx",
+        "effects/guides/sticky-header/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/sticky-header/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "ヘッダーを上に固定し、下へ進むと隠し、上へ戻すと出してください。",
+      "custom": "高さは44px、12px以上で28px。下へ40px進んだらtranslateY(-100%)、上で戻す。fixedならmainにpadding-top。z-indexはモーダルより下。prefers-reduced-motionでは隠さない。",
+      "fix": "見出しがヘッダーの下に隠れます。fixedにしたのに本文のpadding-topが無いので、ヘッダーの高さ分を足してください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/sticky-header"
+  },
+  {
+    "slug": "tabs",
+    "nameJa": "タブ切り替え",
+    "nameEn": "Tabs",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/tabs/index.html",
+        "effects/guides/tabs/style.css",
+        "effects/guides/tabs/script.js"
+      ],
+      "react": [
+        "effects/guides/tabs/react/Effect.jsx",
+        "effects/guides/tabs/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/tabs/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "3つのタブでパネルを一つだけ表示し、選んだタブの下に下線を動かしてください。パネルの文章は最初からHTMLに置いてください。",
+      "custom": "roleはtablist、tab、tabpanel。下線は高さ2px、色#0757c2、幅とtranslateXを選んだタブのoffsetWidthとoffsetLeftに220msで合わせる。非選択パネルはhidden。ArrowRightとArrowLeftで移動。タブ列が溢れたらその列だけ横スクロール。prefers-reduced-motionでは下線の遷移をやめてください。",
+      "fix": "下線がタブより短いです。固定幅をやめ、選択のたびにoffsetWidthを測ってください。またパネルを空のままにしているので、三つの文章を最初からHTMLへ置いてhiddenで切り替えてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/tabs"
+  },
+  {
+    "slug": "text-animation",
+    "nameJa": "1文字ずつ出るテキスト",
+    "nameEn": "Text reveal",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/text-animation/index.html",
+        "effects/guides/text-animation/style.css",
+        "effects/guides/text-animation/script.js"
+      ],
+      "react": [
+        "effects/guides/text-animation/react/Effect.jsx",
+        "effects/guides/text-animation/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/text-animation/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "見出しを1文字ずつ下から出してください。読み上げは全文のままにしてください。",
+      "custom": "1文字の遅延は40ms、移動は8px、opacityとtranslateYだけ。spanはaria-hidden、全文は親。合計1秒以内。句読点の遅延は0。prefers-reduced-motionでは最初から全文。",
+      "fix": "スクリーンリーダーが1文字ずつ読みます。spanにaria-hiddenを付け、親に全文を残してください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/text-animation"
+  },
+  {
+    "slug": "toggle-switch",
+    "nameJa": "トグルスイッチ",
+    "nameEn": "Toggle switch",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/toggle-switch/index.html",
+        "effects/guides/toggle-switch/style.css",
+        "effects/guides/toggle-switch/script.js"
+      ],
+      "react": [
+        "effects/guides/toggle-switch/react/Effect.jsx",
+        "effects/guides/toggle-switch/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/toggle-switch/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "押した瞬間に効く設定を、buttonのトグルスイッチで作ってください。",
+      "custom": "button type=button。aria-pressedを切り替え、文言をオンとオフで変える。色は補助。保存が必要な項目はcheckbox。送信ボタンとは分ける。",
+      "fix": "マウスでしか切り替わりません。divをbuttonにして、EnterとSpaceでaria-pressedが変わるようにしてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/toggle-switch"
+  },
+  {
+    "slug": "typing-animation",
+    "nameJa": "タイピングアニメーション",
+    "nameEn": "Typing",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html",
+      "react",
+      "vue"
+    ],
+    "files": {
+      "html": [
+        "effects/guides/typing-animation/index.html",
+        "effects/guides/typing-animation/style.css",
+        "effects/guides/typing-animation/script.js"
+      ],
+      "react": [
+        "effects/guides/typing-animation/react/Effect.jsx",
+        "effects/guides/typing-animation/react/effect.css"
+      ],
+      "vue": [
+        "effects/guides/typing-animation/vue/Effect.vue"
+      ]
+    },
+    "prompts": {
+      "basic": "短い見出しだけを一文字ずつ表示し、全文は文書に残してください。",
+      "custom": "表示は12字。80msごとに1字。全文はvisually-hiddenにも書く。prefers-reduced-motionでは最初から全文。点滅は::after。段落には使わない。",
+      "fix": "読み上げが空です。スクリプトで足す前に、同じ全文を文書へ書いてください。"
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects/typing-animation"
+  },
+  {
+    "slug": "hover-underline",
+    "nameJa": "ホバー下線",
+    "nameEn": "Hover underline",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/01-hover-underline/index.html",
+        "effects/01-hover-underline/style.css",
+        "effects/01-hover-underline/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "本文中のリンクは、ホバーで下線が左から伸び、マウスを外すと右へ消えるようにしてください。色は今の文字色、太さは2px。アニメは background-size だけにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-01"
+  },
+  {
+    "slug": "dropdown",
+    "nameJa": "ドロップダウン",
+    "nameEn": "Dropdown",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/02-dropdown/index.html",
+        "effects/02-dropdown/style.css",
+        "effects/02-dropdown/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "「豆の種類」ボタンで、下に3件のメニューを開閉してください。開くときは少し下からフェードし、キーボードでも開閉できるように aria-expanded を切り替えてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-02"
+  },
+  {
+    "slug": "magnetic-button",
+    "nameJa": "マグネットボタン",
+    "nameEn": "Magnetic button",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/03-magnetic-button/index.html",
+        "effects/03-magnetic-button/style.css",
+        "effects/03-magnetic-button/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "黒塗りの主要ボタンを、デスクトップではカーソルに最大8pxほど寄らせ、離すとばねで戻してください。スマホでは動かさず、動きを減らす設定では停止してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-03"
+  },
+  {
+    "slug": "mouse-follow-rotation",
+    "nameJa": "マウス追従回転",
+    "nameEn": "Mouse-follow rotation",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/04-mouse-follow-rotation/index.html",
+        "effects/04-mouse-follow-rotation/style.css",
+        "effects/04-mouse-follow-rotation/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "正方形のカードを、枠の中のマウス位置に合わせて rotateX と rotateY で最大20度ほど傾けてください。枠の外に出たら水平に戻し、スマホでは傾けないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-04"
+  },
+  {
+    "slug": "custom-cursor",
+    "nameJa": "カスタムカーソル",
+    "nameEn": "Custom cursor",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/05-custom-cursor/index.html",
+        "effects/05-custom-cursor/style.css",
+        "effects/05-custom-cursor/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "このデモ枠の中だけ、カーソルを青い丸に変えてください。枠の外や、サイトの他の部分は通常のカーソルのままにしてください。タップした位置にも点を動かしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-05"
+  },
+  {
+    "slug": "dot-grid",
+    "nameJa": "ポインター反応背景",
+    "nameEn": "Dot grid",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/06-dot-grid/index.html",
+        "effects/06-dot-grid/style.css",
+        "effects/06-dot-grid/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "8列の青い点の格子を置き、ポインターに近い点だけ scale で大きくしてください。色や位置は変えず、transform だけを使ってください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-06"
+  },
+  {
+    "slug": "cursor-trail",
+    "nameJa": "カーソルトレイル",
+    "nameEn": "Cursor trail",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/07-cursor-trail/index.html",
+        "effects/07-cursor-trail/style.css",
+        "effects/07-cursor-trail/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "この枠の中だけ、ポインターの軌跡に小さな点が残り、0.4秒で縮んで消えるようにしてください。枠の外には点を出さないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-07"
+  },
+  {
+    "slug": "tilt-card",
+    "nameJa": "チルトカード",
+    "nameEn": "Tilt card",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/08-tilt-card/index.html",
+        "effects/08-tilt-card/style.css",
+        "effects/08-tilt-card/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "白い商品カードに、ホバー中だけ perspective 付きの傾きと 4px の浮きを付けてください。離れたら元に戻し、reduced-motion では傾けないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-08"
+  },
+  {
+    "slug": "hover-reveal",
+    "nameJa": "ホバーリビール",
+    "nameEn": "Hover reveal",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/09-hover-reveal/index.html",
+        "effects/09-hover-reveal/style.css",
+        "effects/09-hover-reveal/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "カードにホバーしたとき、入った側（左か右）から薄い青が scaleX で広がるようにしてください。中の文字は動かさないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-09"
+  },
+  {
+    "slug": "tooltip",
+    "nameJa": "ツールチップ",
+    "nameEn": "Tooltip",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/10-tooltip/index.html",
+        "effects/10-tooltip/style.css",
+        "effects/10-tooltip/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "「ライトロースト」に点線を付け、ホバーとフォーカスとタップで「酸味がやわらかい煎り方」と表示してください。説明は枠の中に収め、レイアウトは動かさないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-10"
+  },
+  {
+    "slug": "cursor-spotlight",
+    "nameJa": "カーソルスポットライト",
+    "nameEn": "Cursor spotlight",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/11-cursor-spotlight/index.html",
+        "effects/11-cursor-spotlight/style.css",
+        "effects/11-cursor-spotlight/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "2枚のプランカードの上に、ポインターを追う丸いスポットライトを重ねてください。光の外は少し暗くし、カードの中身は読めるままにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-11"
+  },
+  {
+    "slug": "shared-element",
+    "nameJa": "共有要素トランジション",
+    "nameEn": "Shared element",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/12-shared-element/index.html",
+        "effects/12-shared-element/style.css",
+        "effects/12-shared-element/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "「エチオピア」のカードをクリックすると、同じカードが横に広がり、説明の1行が出るようにしてください。対応ブラウザでは View Transitions を使い、無ければ width の変化に戻してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-12"
+  },
+  {
+    "slug": "icon-morph",
+    "nameJa": "アイコンモーフィング",
+    "nameEn": "Icon morph",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/15-icon-morph/index.html",
+        "effects/15-icon-morph/style.css",
+        "effects/15-icon-morph/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "再生アイコンをクリックすると一時停止の2本線に替わるようにしてください。ハートはクリックのたびに一度だけ拡大して戻してください。色の変化で意味が伝わらなくならないようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-15"
+  },
+  {
+    "slug": "ripple",
+    "nameJa": "リップル",
+    "nameEn": "Ripple",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/16-ripple/index.html",
+        "effects/16-ripple/style.css",
+        "effects/16-ripple/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "黒いボタンを押した位置から、白い半透明の円が広がって消えるようにしてください。円はボタンの中に収め、transform と opacity だけで動かしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-16"
+  },
+  {
+    "slug": "success-feedback",
+    "nameJa": "成功フィードバック",
+    "nameEn": "Success feedback",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/17-success-feedback/index.html",
+        "effects/17-success-feedback/style.css",
+        "effects/17-success-feedback/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンを押したら文言を「送信しています」にし、0.7秒後に「受け付けました」へ変えてください。くるくるの絵だけにせず、文字でも状態が分かるようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-17"
+  },
+  {
+    "slug": "number-roll",
+    "nameJa": "数字ロール",
+    "nameEn": "Number roll",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/18-number-roll/index.html",
+        "effects/18-number-roll/style.css",
+        "effects/18-number-roll/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンを押したら、0から1280まで0.7秒で増える数字を表示してください。等幅の数字にして、幅がガタつかないようにしてください。動きを減らす設定では最初から1280を出してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-18"
+  },
+  {
+    "slug": "toast",
+    "nameJa": "トースト",
+    "nameEn": "Toast",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/19-toast/index.html",
+        "effects/19-toast/style.css",
+        "effects/19-toast/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "画面右下に「カートに入れました」と出し、下の線が2.4秒で左から消えたらトーストも閉じてください。連続で押しても重ならないようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-19"
+  },
+  {
+    "slug": "drawer",
+    "nameJa": "ドロワー",
+    "nameEn": "Drawer",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/20-drawer/index.html",
+        "effects/20-drawer/style.css",
+        "effects/20-drawer/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "「カート」で右からパネルが入り、「閉じる」で戻るようにしてください。動きは translateX だけにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-20"
+  },
+  {
+    "slug": "layout-animation",
+    "nameJa": "レイアウトアニメーション",
+    "nameEn": "Layout animation",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/21-layout-animation/index.html",
+        "effects/21-layout-animation/style.css",
+        "effects/21-layout-animation/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "3つの袋のうち先頭を末尾へ移し、移動した袋だけが元の座標から新しい位置へ translate で滑るようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-21"
+  },
+  {
+    "slug": "skeleton",
+    "nameJa": "スケルトン",
+    "nameEn": "Skeleton",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/23-skeleton/index.html",
+        "effects/23-skeleton/style.css",
+        "effects/23-skeleton/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンを押したら灰色の棒を3本出し、光が左から右へ流れて、0.9秒後に「エチオピア ライト」の文言に替えてください。棒の高さは最初から確保してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-23"
+  },
+  {
+    "slug": "error-feedback",
+    "nameJa": "エラーフィードバック",
+    "nameEn": "Error feedback",
+    "group": "Vol.1 基本",
+    "groupEn": "Vol.1 basics",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/25-error-feedback/index.html",
+        "effects/25-error-feedback/style.css",
+        "effects/25-error-feedback/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "メール欄が空、または @ が無い状態で送信したら、欄を左右に二度振り、赤い「メールの形式を確認してください。」を出してください。正しい形なら赤を消してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects#effect-25"
+  },
+  {
+    "slug": "fluid-tabs",
+    "nameJa": "流体ハイライト",
+    "nameEn": "Fluid tab highlight",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/01-fluid-tabs/index.html",
+        "effects/vol2/01-fluid-tabs/style.css",
+        "effects/vol2/01-fluid-tabs/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "タブのピルを、押したタブの幅と位置へ220msで動かしてください。文字はピルの上でも黒のままにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-01"
+  },
+  {
+    "slug": "edge-glow",
+    "nameJa": "カード追光",
+    "nameEn": "Pointer edge glow",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/02-edge-glow/index.html",
+        "effects/vol2/02-edge-glow/style.css",
+        "effects/vol2/02-edge-glow/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "カードの縁のうち、ポインターに近い部分だけを明るくしてください。枠から出たら消してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-02"
+  },
+  {
+    "slug": "stagger",
+    "nameJa": "時差フェードイン",
+    "nameEn": "Staggered reveal",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/03-stagger/index.html",
+        "effects/vol2/03-stagger/style.css",
+        "effects/vol2/03-stagger/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "見出しのあと、項目を80msずつ遅らせて表示してください。一度出したら待たないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-03"
+  },
+  {
+    "slug": "expand",
+    "nameJa": "その場展開",
+    "nameEn": "In-place expand",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/04-expand/index.html",
+        "effects/vol2/04-expand/style.css",
+        "effects/vol2/04-expand/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "カードを押すと、その場で詳細が開き、Escapeで閉じてフォーカスを戻してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-04"
+  },
+  {
+    "slug": "magnet",
+    "nameJa": "マグネットボタン",
+    "nameEn": "Magnetic CTA",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/05-magnet/index.html",
+        "effects/vol2/05-magnet/style.css",
+        "effects/vol2/05-magnet/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "黒ボタンの見た目だけを、カーソルへ最大8px寄せてください。当たり判定の箱は動かさないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-05"
+  },
+  {
+    "slug": "overview",
+    "nameJa": "一覧オーバービュー",
+    "nameEn": "Stack to grid",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/06-overview/index.html",
+        "effects/vol2/06-overview/style.css",
+        "effects/vol2/06-overview/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "4枚の束を、ボタンで2列の格子に開いてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-06"
+  },
+  {
+    "slug": "carousel-3d",
+    "nameJa": "3Dカルーセル",
+    "nameEn": "3D carousel",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/07-carousel-3d/index.html",
+        "effects/vol2/07-carousel-3d/style.css",
+        "effects/vol2/07-carousel-3d/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "3枚をperspectiveの中で並べ、中央だけ正面にしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-07"
+  },
+  {
+    "slug": "glass-dock",
+    "nameJa": "ガラスドック",
+    "nameEn": "Glass dock",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/08-glass-dock/index.html",
+        "effects/vol2/08-glass-dock/style.css",
+        "effects/vol2/08-glass-dock/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "すりガラスのバーで、ホバーしたアイコンだけを少し大きくしてください。タップでも選べます。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-08"
+  },
+  {
+    "slug": "glass-menu",
+    "nameJa": "ガラスメニュー",
+    "nameEn": "Glass menu",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/09-glass-menu/index.html",
+        "effects/vol2/09-glass-menu/style.css",
+        "effects/vol2/09-glass-menu/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンの下に半透明のメニューを開き、Escapeで閉じてください。文字はぼかさないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-09"
+  },
+  {
+    "slug": "drag-sort",
+    "nameJa": "ドラッグ並べ替え",
+    "nameEn": "Drag to reorder",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/10-drag-sort/index.html",
+        "effects/vol2/10-drag-sort/style.css",
+        "effects/vol2/10-drag-sort/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "持ち手で行を上下に入れ替えてください。ボタンでも同じ順番変更ができるようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-10"
+  },
+  {
+    "slug": "pricing",
+    "nameJa": "料金カード選択",
+    "nameEn": "Pricing card select",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/11-pricing/index.html",
+        "effects/vol2/11-pricing/style.css",
+        "effects/vol2/11-pricing/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "3枚のうち選んだカードだけを少し広くし、チェックを出してください。金額は見本であると分かるようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-11"
+  },
+  {
+    "slug": "before-after",
+    "nameJa": "ドラッグ比較",
+    "nameEn": "Before/after slider",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/12-before-after/index.html",
+        "effects/vol2/12-before-after/style.css",
+        "effects/vol2/12-before-after/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "二つの面を重ね、縦の仕切りをドラッグと矢印キーで動かしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-12"
+  },
+  {
+    "slug": "path-draw",
+    "nameJa": "手書き文字の描画",
+    "nameEn": "Path draw",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/13-path-draw/index.html",
+        "effects/vol2/13-path-draw/style.css",
+        "effects/vol2/13-path-draw/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "SVGの線を、枠に入ったときだけ描いてください。動きを減らす設定では最初から描き終わった線にしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-13"
+  },
+  {
+    "slug": "hold",
+    "nameJa": "長押しチャージ",
+    "nameEn": "Hold to confirm",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/14-hold/index.html",
+        "effects/vol2/14-hold/style.css",
+        "effects/vol2/14-hold/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンを押し続けたときだけ輪が進み、離すと戻るようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-14"
+  },
+  {
+    "slug": "theme-circle",
+    "nameJa": "円形テーマ切替",
+    "nameEn": "Circular theme reveal",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/15-theme-circle/index.html",
+        "effects/vol2/15-theme-circle/style.css",
+        "effects/vol2/15-theme-circle/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンから円を広げて、この枠だけ明暗を入れ替えてください。文字の位置は動かさないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-15"
+  },
+  {
+    "slug": "peel",
+    "nameJa": "ステッカーめくり",
+    "nameEn": "Sticker peel",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/16-peel/index.html",
+        "effects/vol2/16-peel/style.css",
+        "effects/vol2/16-peel/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "シールの右下をドラッグし、半分を超えたらはがれ、足りなければ戻るようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-16"
+  },
+  {
+    "slug": "pixel",
+    "nameJa": "ピクセル分解",
+    "nameEn": "Pixel dissolve",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/17-pixel/index.html",
+        "effects/vol2/17-pixel/style.css",
+        "effects/vol2/17-pixel/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "サムネイルを外すとマスが散り、戻すと格子に戻してください。動きを減らす設定ではフェードだけにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-17"
+  },
+  {
+    "slug": "upload",
+    "nameJa": "アップロード変形",
+    "nameEn": "Upload morph",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/18-upload/index.html",
+        "effects/vol2/18-upload/style.css",
+        "effects/vol2/18-upload/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンを押すと、その場で進捗の表示になり、終わったら完了と出してください。ファイルは送らないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-18"
+  },
+  {
+    "slug": "variable-font",
+    "nameJa": "可変フォント幅",
+    "nameEn": "Variable font width",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/19-variable-font/index.html",
+        "effects/vol2/19-variable-font/style.css",
+        "effects/vol2/19-variable-font/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "DESKの文字幅だけを変えてください。大きさ、ベースライン、中央は変えないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-19"
+  },
+  {
+    "slug": "flip-clock",
+    "nameJa": "フリップ時計",
+    "nameEn": "Flip clock",
+    "group": "Vol.2 上質",
+    "groupEn": "Vol.2 refined",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol2/20-flip-clock/index.html",
+        "effects/vol2/20-flip-clock/style.css",
+        "effects/vol2/20-flip-clock/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンを押すたびに、一の位だけが次の数字へめくれるようにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-20#effect-20"
+  },
+  {
+    "slug": "mega-menu",
+    "nameJa": "メガメニュー",
+    "nameEn": "Mega menu",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/03-mega-menu/index.html",
+        "effects/vol3/03-mega-menu/style.css",
+        "effects/vol3/03-mega-menu/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ナビのボタンで、3列のパネルを開閉してください。aria-expandedを切り替え、Escapeで閉じてください。ホバーだけで開かないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-03"
+  },
+  {
+    "slug": "floating-label",
+    "nameJa": "フローティングラベル",
+    "nameEn": "Floating label",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/13-float/index.html",
+        "effects/vol3/13-float/style.css",
+        "effects/vol3/13-float/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "inputのplaceholderは空白1文字にし、ラベルは枠の中から上へ16px動かしてください。フォーカスと入力済みの両方で上がった状態を保ってください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-13"
+  },
+  {
+    "slug": "password-toggle",
+    "nameJa": "パスワード表示切替",
+    "nameEn": "Password toggle",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/14-password/index.html",
+        "effects/vol3/14-password/style.css",
+        "effects/vol3/14-password/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "パスワード欄のtypeをtextとpasswordで切り替え、ボタンはaria-pressedにしてください。強度は文字数で幅を変える見本にし、送信はしないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-14"
+  },
+  {
+    "slug": "form-validation",
+    "nameJa": "リアルタイムバリデーション",
+    "nameEn": "Live validation",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/15-valid/index.html",
+        "effects/vol3/15-valid/style.css",
+        "effects/vol3/15-valid/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "入力のたびにメールの形を見て、違うときは理由を、合うときは短い肯定を出してください。送信前まで赤だけで止めないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-15"
+  },
+  {
+    "slug": "file-upload",
+    "nameJa": "ファイルドロップ",
+    "nameEn": "File drop",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/17-file/index.html",
+        "effects/vol3/17-file/style.css",
+        "effects/vol3/17-file/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ドロップ領域はdragoverで色を変え、dropでファイル名だけを一覧に足してください。中身は送らず、Enterでも同じ一覧に見本の名前を足してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-17"
+  },
+  {
+    "slug": "like-button",
+    "nameJa": "いいねボタン",
+    "nameEn": "Like button",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/18-like/index.html",
+        "effects/vol3/18-like/style.css",
+        "effects/vol3/18-like/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "ボタンはaria-pressedにし、オンで件数を1増やし、粒は6個までにしてください。もう一度押すと件数を戻し、動きを減らす設定では粒を出さないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-18"
+  },
+  {
+    "slug": "confetti",
+    "nameJa": "紙吹雪",
+    "nameEn": "Confetti",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/19-confetti/index.html",
+        "effects/vol3/19-confetti/style.css",
+        "effects/vol3/19-confetti/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "完了ボタンで、枠の中に小さな四角を14個まで出し、0.8秒で消してください。ページ全体には出さず、動きを減らす設定では散らさないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-19"
+  },
+  {
+    "slug": "copy-button",
+    "nameJa": "コピーボタン",
+    "nameEn": "Copy button",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/20-copy/index.html",
+        "effects/vol3/20-copy/style.css",
+        "effects/vol3/20-copy/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "コードの文字をclipboardへ書き、ボタンの文言を「コピーしました」に変えてください。失敗したら文言で知らせ、アイコンだけにしないでください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-20"
+  },
+  {
+    "slug": "load-more",
+    "nameJa": "もっと見る",
+    "nameEn": "Load more",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/21-more/index.html",
+        "effects/vol3/21-more/style.css",
+        "effects/vol3/21-more/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "最初の2件はHTMLに置き、ボタンで次の名前を1件ずつ足してください。残りが無くなったらボタンを無効にしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-21"
+  },
+  {
+    "slug": "bottom-sheet",
+    "nameJa": "ボトムシート",
+    "nameEn": "Bottom sheet",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/22-sheet/index.html",
+        "effects/vol3/22-sheet/style.css",
+        "effects/vol3/22-sheet/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "画面下のシートを、ボタンで高さ48pxと70%に切り替えてください。Escapeで低い方へ戻し、中の選択は見本の文言だけにしてください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-22"
+  },
+  {
+    "slug": "swipe-delete",
+    "nameJa": "スワイプで削除",
+    "nameEn": "Swipe to delete",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/23-swipe/index.html",
+        "effects/vol3/23-swipe/style.css",
+        "effects/vol3/23-swipe/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "各行に削除ボタンを置き、押したらその行を隠してください。実データの削除はせず、見本だと分かる文言を残してください。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-23"
+  },
+  {
+    "slug": "fab",
+    "nameJa": "FAB展開",
+    "nameEn": "Floating action",
+    "group": "Vol.3 定番UI",
+    "groupEn": "Vol.3 standard UI",
+    "frameworks": [
+      "html"
+    ],
+    "files": {
+      "html": [
+        "effects/vol3/24-fab/index.html",
+        "effects/vol3/24-fab/style.css",
+        "effects/vol3/24-fab/script.js"
+      ],
+      "react": [],
+      "vue": []
+    },
+    "prompts": {
+      "basic": "右下のボタンで、3つのサブボタンを上に出してください。aria-expandedを切り替え、開いているあいだも主ボタンは押せます。",
+      "custom": "",
+      "fix": ""
+    },
+    "url": "https://ai.pro-tech.jp/tools/web-effects-3#effect-24"
+  }
+]
